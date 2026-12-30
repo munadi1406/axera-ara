@@ -1,0 +1,1003 @@
+{
+  "data_sessions": 753,
+  "historical_sessions": 750,
+  "test_dates": [
+    "2026-09-29",
+    "2026-12-21"
+  ],
+  "n_features": 52,
+  "validation": {
+    "up5": {
+      "n_candidates": 42740,
+      "n_valid": 42732,
+      "hits": 7725,
+      "base_rate": 0.18077787138444257,
+      "auc": 0.7774475765965623,
+      "ap": 0.4149051620336984,
+      "brier": 0.12694568199453182,
+      "top": {
+        "1": {
+          "picks": 60,
+          "verified": 60,
+          "hits": 44,
+          "precision_conservative": 0.7333333333333333,
+          "recall_valid": 0.0056957928802588995,
+          "days_with_hit": 44,
+          "days": 60
+        },
+        "3": {
+          "picks": 180,
+          "verified": 180,
+          "hits": 131,
+          "precision_conservative": 0.7277777777777777,
+          "recall_valid": 0.016957928802588996,
+          "days_with_hit": 58,
+          "days": 60
+        },
+        "5": {
+          "picks": 300,
+          "verified": 300,
+          "hits": 218,
+          "precision_conservative": 0.7266666666666667,
+          "recall_valid": 0.028220064724919093,
+          "days_with_hit": 60,
+          "days": 60
+        },
+        "10": {
+          "picks": 600,
+          "verified": 600,
+          "hits": 379,
+          "precision_conservative": 0.6316666666666667,
+          "recall_valid": 0.049061488673139156,
+          "days_with_hit": 60,
+          "days": 60
+        },
+        "20": {
+          "picks": 1200,
+          "verified": 1200,
+          "hits": 675,
+          "precision_conservative": 0.5625,
+          "recall_valid": 0.08737864077669903,
+          "days_with_hit": 60,
+          "days": 60
+        }
+      }
+    },
+    "up10": {
+      "n_candidates": 42740,
+      "n_valid": 42732,
+      "hits": 2792,
+      "base_rate": 0.0653374520265843,
+      "auc": 0.809765714115586,
+      "ap": 0.26144132716110197,
+      "brier": 0.05448986790092462,
+      "top": {
+        "1": {
+          "picks": 60,
+          "verified": 60,
+          "hits": 40,
+          "precision_conservative": 0.6666666666666666,
+          "recall_valid": 0.014326647564469915,
+          "days_with_hit": 40,
+          "days": 60
+        },
+        "3": {
+          "picks": 180,
+          "verified": 180,
+          "hits": 108,
+          "precision_conservative": 0.6,
+          "recall_valid": 0.03868194842406877,
+          "days_with_hit": 57,
+          "days": 60
+        },
+        "5": {
+          "picks": 300,
+          "verified": 300,
+          "hits": 159,
+          "precision_conservative": 0.53,
+          "recall_valid": 0.056948424068767906,
+          "days_with_hit": 59,
+          "days": 60
+        },
+        "10": {
+          "picks": 600,
+          "verified": 600,
+          "hits": 261,
+          "precision_conservative": 0.435,
+          "recall_valid": 0.09348137535816618,
+          "days_with_hit": 60,
+          "days": 60
+        },
+        "20": {
+          "picks": 1200,
+          "verified": 1200,
+          "hits": 423,
+          "precision_conservative": 0.3525,
+          "recall_valid": 0.15150429799426934,
+          "days_with_hit": 60,
+          "days": 60
+        }
+      }
+    },
+    "up15": {
+      "n_candidates": 42740,
+      "n_valid": 42732,
+      "hits": 1442,
+      "base_rate": 0.03374520265842928,
+      "auc": 0.8319610891334221,
+      "ap": 0.20628198015091762,
+      "brier": 0.02954361305555951,
+      "top": {
+        "1": {
+          "picks": 60,
+          "verified": 60,
+          "hits": 34,
+          "precision_conservative": 0.5666666666666667,
+          "recall_valid": 0.023578363384188627,
+          "days_with_hit": 34,
+          "days": 60
+        },
+        "3": {
+          "picks": 180,
+          "verified": 180,
+          "hits": 92,
+          "precision_conservative": 0.5111111111111111,
+          "recall_valid": 0.0638002773925104,
+          "days_with_hit": 50,
+          "days": 60
+        },
+        "5": {
+          "picks": 300,
+          "verified": 300,
+          "hits": 125,
+          "precision_conservative": 0.4166666666666667,
+          "recall_valid": 0.08668515950069348,
+          "days_with_hit": 56,
+          "days": 60
+        },
+        "10": {
+          "picks": 600,
+          "verified": 600,
+          "hits": 210,
+          "precision_conservative": 0.35,
+          "recall_valid": 0.14563106796116504,
+          "days_with_hit": 59,
+          "days": 60
+        },
+        "20": {
+          "picks": 1200,
+          "verified": 1200,
+          "hits": 310,
+          "precision_conservative": 0.25833333333333336,
+          "recall_valid": 0.21497919556171982,
+          "days_with_hit": 60,
+          "days": 60
+        }
+      }
+    },
+    "ara": {
+      "n_candidates": 42740,
+      "n_valid": 42732,
+      "hits": 341,
+      "base_rate": 0.00797996817373397,
+      "auc": 0.8645724542730984,
+      "ap": 0.15963986289260823,
+      "brier": 0.0072162907859618305,
+      "top": {
+        "1": {
+          "picks": 60,
+          "verified": 60,
+          "hits": 20,
+          "precision_conservative": 0.3333333333333333,
+          "recall_valid": 0.05865102639296188,
+          "days_with_hit": 20,
+          "days": 60
+        },
+        "3": {
+          "picks": 180,
+          "verified": 180,
+          "hits": 48,
+          "precision_conservative": 0.26666666666666666,
+          "recall_valid": 0.14076246334310852,
+          "days_with_hit": 32,
+          "days": 60
+        },
+        "5": {
+          "picks": 300,
+          "verified": 300,
+          "hits": 62,
+          "precision_conservative": 0.20666666666666667,
+          "recall_valid": 0.18181818181818182,
+          "days_with_hit": 36,
+          "days": 60
+        },
+        "10": {
+          "picks": 600,
+          "verified": 600,
+          "hits": 92,
+          "precision_conservative": 0.15333333333333332,
+          "recall_valid": 0.2697947214076246,
+          "days_with_hit": 42,
+          "days": 60
+        },
+        "20": {
+          "picks": 1200,
+          "verified": 1200,
+          "hits": 132,
+          "precision_conservative": 0.11,
+          "recall_valid": 0.3870967741935484,
+          "days_with_hit": 47,
+          "days": 60
+        }
+      }
+    }
+  },
+  "v2_common": {
+    "v2": {
+      "n_candidates": 22360,
+      "n_valid": 22360,
+      "hits": 120,
+      "base_rate": 0.005366726296958855,
+      "auc": 0.8392513489208633,
+      "ap": 0.06165097294487869,
+      "brier": 0.0052175621155558264,
+      "top": {
+        "1": {
+          "picks": 60,
+          "verified": 60,
+          "hits": 10,
+          "precision_conservative": 0.16666666666666666,
+          "recall_valid": 0.08333333333333333,
+          "days_with_hit": 10,
+          "days": 60
+        },
+        "3": {
+          "picks": 180,
+          "verified": 180,
+          "hits": 17,
+          "precision_conservative": 0.09444444444444444,
+          "recall_valid": 0.14166666666666666,
+          "days_with_hit": 14,
+          "days": 60
+        },
+        "5": {
+          "picks": 300,
+          "verified": 300,
+          "hits": 26,
+          "precision_conservative": 0.08666666666666667,
+          "recall_valid": 0.21666666666666667,
+          "days_with_hit": 20,
+          "days": 60
+        },
+        "10": {
+          "picks": 600,
+          "verified": 600,
+          "hits": 40,
+          "precision_conservative": 0.06666666666666667,
+          "recall_valid": 0.3333333333333333,
+          "days_with_hit": 26,
+          "days": 60
+        },
+        "20": {
+          "picks": 1200,
+          "verified": 1200,
+          "hits": 48,
+          "precision_conservative": 0.04,
+          "recall_valid": 0.4,
+          "days_with_hit": 29,
+          "days": 60
+        }
+      }
+    },
+    "v3": {
+      "n_candidates": 22360,
+      "n_valid": 22360,
+      "hits": 120,
+      "base_rate": 0.005366726296958855,
+      "auc": 0.8435135641486812,
+      "ap": 0.06101615925086263,
+      "brier": 0.005225263199359028,
+      "top": {
+        "1": {
+          "picks": 60,
+          "verified": 60,
+          "hits": 7,
+          "precision_conservative": 0.11666666666666667,
+          "recall_valid": 0.058333333333333334,
+          "days_with_hit": 7,
+          "days": 60
+        },
+        "3": {
+          "picks": 180,
+          "verified": 180,
+          "hits": 19,
+          "precision_conservative": 0.10555555555555556,
+          "recall_valid": 0.15833333333333333,
+          "days_with_hit": 17,
+          "days": 60
+        },
+        "5": {
+          "picks": 300,
+          "verified": 300,
+          "hits": 28,
+          "precision_conservative": 0.09333333333333334,
+          "recall_valid": 0.23333333333333334,
+          "days_with_hit": 21,
+          "days": 60
+        },
+        "10": {
+          "picks": 600,
+          "verified": 600,
+          "hits": 37,
+          "precision_conservative": 0.06166666666666667,
+          "recall_valid": 0.30833333333333335,
+          "days_with_hit": 25,
+          "days": 60
+        },
+        "20": {
+          "picks": 1200,
+          "verified": 1200,
+          "hits": 52,
+          "precision_conservative": 0.043333333333333335,
+          "recall_valid": 0.43333333333333335,
+          "days_with_hit": 30,
+          "days": 60
+        }
+      }
+    }
+  },
+  "liquidity": {
+    "LIQUID": {
+      "n_candidates": 23705,
+      "n_valid": 23699,
+      "hits": 131,
+      "base_rate": 0.005527659394911177,
+      "auc": 0.8461275607240766,
+      "ap": 0.06329971579235331,
+      "brier": 0.00537005420451789,
+      "top": {
+        "1": {
+          "picks": 60,
+          "verified": 60,
+          "hits": 7,
+          "precision_conservative": 0.11666666666666667,
+          "recall_valid": 0.05343511450381679,
+          "days_with_hit": 7,
+          "days": 60
+        },
+        "3": {
+          "picks": 180,
+          "verified": 180,
+          "hits": 21,
+          "precision_conservative": 0.11666666666666667,
+          "recall_valid": 0.16030534351145037,
+          "days_with_hit": 18,
+          "days": 60
+        },
+        "5": {
+          "picks": 300,
+          "verified": 300,
+          "hits": 30,
+          "precision_conservative": 0.1,
+          "recall_valid": 0.22900763358778625,
+          "days_with_hit": 22,
+          "days": 60
+        },
+        "10": {
+          "picks": 600,
+          "verified": 600,
+          "hits": 42,
+          "precision_conservative": 0.07,
+          "recall_valid": 0.32061068702290074,
+          "days_with_hit": 27,
+          "days": 60
+        },
+        "20": {
+          "picks": 1200,
+          "verified": 1200,
+          "hits": 56,
+          "precision_conservative": 0.04666666666666667,
+          "recall_valid": 0.42748091603053434,
+          "days_with_hit": 32,
+          "days": 60
+        }
+      }
+    },
+    "MID": {
+      "n_candidates": 9469,
+      "n_valid": 9469,
+      "hits": 91,
+      "base_rate": 0.00961030731861865,
+      "auc": 0.8751438367561207,
+      "ap": 0.223693165182377,
+      "brier": 0.008331530826570439,
+      "top": {
+        "1": {
+          "picks": 60,
+          "verified": 60,
+          "hits": 17,
+          "precision_conservative": 0.2833333333333333,
+          "recall_valid": 0.18681318681318682,
+          "days_with_hit": 17,
+          "days": 60
+        },
+        "3": {
+          "picks": 180,
+          "verified": 180,
+          "hits": 31,
+          "precision_conservative": 0.17222222222222222,
+          "recall_valid": 0.34065934065934067,
+          "days_with_hit": 25,
+          "days": 60
+        },
+        "5": {
+          "picks": 300,
+          "verified": 300,
+          "hits": 44,
+          "precision_conservative": 0.14666666666666667,
+          "recall_valid": 0.4835164835164835,
+          "days_with_hit": 30,
+          "days": 60
+        },
+        "10": {
+          "picks": 600,
+          "verified": 600,
+          "hits": 49,
+          "precision_conservative": 0.08166666666666667,
+          "recall_valid": 0.5384615384615384,
+          "days_with_hit": 32,
+          "days": 60
+        },
+        "20": {
+          "picks": 1200,
+          "verified": 1200,
+          "hits": 63,
+          "precision_conservative": 0.0525,
+          "recall_valid": 0.6923076923076923,
+          "days_with_hit": 37,
+          "days": 60
+        }
+      }
+    },
+    "THIN": {
+      "n_candidates": 9566,
+      "n_valid": 9564,
+      "hits": 119,
+      "base_rate": 0.012442492680886659,
+      "auc": 0.8716434376821136,
+      "ap": 0.2236703897869985,
+      "brier": 0.010686988485576747,
+      "top": {
+        "1": {
+          "picks": 60,
+          "verified": 60,
+          "hits": 14,
+          "precision_conservative": 0.23333333333333334,
+          "recall_valid": 0.11764705882352941,
+          "days_with_hit": 14,
+          "days": 60
+        },
+        "3": {
+          "picks": 180,
+          "verified": 180,
+          "hits": 37,
+          "precision_conservative": 0.20555555555555555,
+          "recall_valid": 0.31092436974789917,
+          "days_with_hit": 27,
+          "days": 60
+        },
+        "5": {
+          "picks": 300,
+          "verified": 300,
+          "hits": 46,
+          "precision_conservative": 0.15333333333333332,
+          "recall_valid": 0.3865546218487395,
+          "days_with_hit": 31,
+          "days": 60
+        },
+        "10": {
+          "picks": 600,
+          "verified": 600,
+          "hits": 59,
+          "precision_conservative": 0.09833333333333333,
+          "recall_valid": 0.4957983193277311,
+          "days_with_hit": 34,
+          "days": 60
+        },
+        "20": {
+          "picks": 1200,
+          "verified": 1200,
+          "hits": 75,
+          "precision_conservative": 0.0625,
+          "recall_valid": 0.6302521008403361,
+          "days_with_hit": 36,
+          "days": 60
+        }
+      }
+    }
+  },
+  "calibration_bins": [
+    {
+      "n": 33352,
+      "pred": 0.0036632048179581684,
+      "actual": 0.002428639961621492
+    },
+    {
+      "n": 6692,
+      "pred": 0.014999821369077779,
+      "actual": 0.01210400478182905
+    },
+    {
+      "n": 1741,
+      "pred": 0.0344791145661369,
+      "actual": 0.030442274554853533
+    },
+    {
+      "n": 575,
+      "pred": 0.06729572920646693,
+      "actual": 0.08521739130434783
+    },
+    {
+      "n": 210,
+      "pred": 0.1349256047801312,
+      "actual": 0.1
+    },
+    {
+      "n": 162,
+      "pred": 0.36612162003702853,
+      "actual": 0.345679012345679
+    }
+  ],
+  "holdout_22_diagnostic": {
+    "up5": {
+      "n_candidates": 696,
+      "n_valid": 696,
+      "hits": 92,
+      "base_rate": 0.13218390804597702,
+      "auc": 0.7974553699971206,
+      "ap": 0.3797297579501273,
+      "brier": 0.09848743937302684,
+      "top": {
+        "1": {
+          "picks": 1,
+          "verified": 1,
+          "hits": 0,
+          "precision_conservative": 0.0,
+          "recall_valid": 0.0,
+          "days_with_hit": 0,
+          "days": 1
+        },
+        "3": {
+          "picks": 3,
+          "verified": 3,
+          "hits": 1,
+          "precision_conservative": 0.3333333333333333,
+          "recall_valid": 0.010869565217391304,
+          "days_with_hit": 1,
+          "days": 1
+        },
+        "5": {
+          "picks": 5,
+          "verified": 5,
+          "hits": 3,
+          "precision_conservative": 0.6,
+          "recall_valid": 0.03260869565217391,
+          "days_with_hit": 1,
+          "days": 1
+        },
+        "10": {
+          "picks": 10,
+          "verified": 10,
+          "hits": 7,
+          "precision_conservative": 0.7,
+          "recall_valid": 0.07608695652173914,
+          "days_with_hit": 1,
+          "days": 1
+        },
+        "20": {
+          "picks": 20,
+          "verified": 20,
+          "hits": 11,
+          "precision_conservative": 0.55,
+          "recall_valid": 0.11956521739130435,
+          "days_with_hit": 1,
+          "days": 1
+        }
+      }
+    },
+    "up10": {
+      "n_candidates": 696,
+      "n_valid": 696,
+      "hits": 32,
+      "base_rate": 0.04597701149425287,
+      "auc": 0.8127823795180722,
+      "ap": 0.21694051349079954,
+      "brier": 0.040379285880145895,
+      "top": {
+        "1": {
+          "picks": 1,
+          "verified": 1,
+          "hits": 0,
+          "precision_conservative": 0.0,
+          "recall_valid": 0.0,
+          "days_with_hit": 0,
+          "days": 1
+        },
+        "3": {
+          "picks": 3,
+          "verified": 3,
+          "hits": 1,
+          "precision_conservative": 0.3333333333333333,
+          "recall_valid": 0.03125,
+          "days_with_hit": 1,
+          "days": 1
+        },
+        "5": {
+          "picks": 5,
+          "verified": 5,
+          "hits": 2,
+          "precision_conservative": 0.4,
+          "recall_valid": 0.0625,
+          "days_with_hit": 1,
+          "days": 1
+        },
+        "10": {
+          "picks": 10,
+          "verified": 10,
+          "hits": 3,
+          "precision_conservative": 0.3,
+          "recall_valid": 0.09375,
+          "days_with_hit": 1,
+          "days": 1
+        },
+        "20": {
+          "picks": 20,
+          "verified": 20,
+          "hits": 7,
+          "precision_conservative": 0.35,
+          "recall_valid": 0.21875,
+          "days_with_hit": 1,
+          "days": 1
+        }
+      }
+    },
+    "up15": {
+      "n_candidates": 696,
+      "n_valid": 696,
+      "hits": 14,
+      "base_rate": 0.020114942528735632,
+      "auc": 0.8821742773355676,
+      "ap": 0.24107096192223912,
+      "brier": 0.01794502198000361,
+      "top": {
+        "1": {
+          "picks": 1,
+          "verified": 1,
+          "hits": 0,
+          "precision_conservative": 0.0,
+          "recall_valid": 0.0,
+          "days_with_hit": 0,
+          "days": 1
+        },
+        "3": {
+          "picks": 3,
+          "verified": 3,
+          "hits": 2,
+          "precision_conservative": 0.6666666666666666,
+          "recall_valid": 0.14285714285714285,
+          "days_with_hit": 1,
+          "days": 1
+        },
+        "5": {
+          "picks": 5,
+          "verified": 5,
+          "hits": 2,
+          "precision_conservative": 0.4,
+          "recall_valid": 0.14285714285714285,
+          "days_with_hit": 1,
+          "days": 1
+        },
+        "10": {
+          "picks": 10,
+          "verified": 10,
+          "hits": 3,
+          "precision_conservative": 0.3,
+          "recall_valid": 0.21428571428571427,
+          "days_with_hit": 1,
+          "days": 1
+        },
+        "20": {
+          "picks": 20,
+          "verified": 20,
+          "hits": 5,
+          "precision_conservative": 0.25,
+          "recall_valid": 0.35714285714285715,
+          "days_with_hit": 1,
+          "days": 1
+        }
+      }
+    },
+    "ara": {
+      "n_candidates": 696,
+      "n_valid": 696,
+      "hits": 4,
+      "base_rate": 0.005747126436781609,
+      "auc": 0.8190028901734103,
+      "ap": 0.05209230242632662,
+      "brier": 0.006007272059002378,
+      "top": {
+        "1": {
+          "picks": 1,
+          "verified": 1,
+          "hits": 0,
+          "precision_conservative": 0.0,
+          "recall_valid": 0.0,
+          "days_with_hit": 0,
+          "days": 1
+        },
+        "3": {
+          "picks": 3,
+          "verified": 3,
+          "hits": 0,
+          "precision_conservative": 0.0,
+          "recall_valid": 0.0,
+          "days_with_hit": 0,
+          "days": 1
+        },
+        "5": {
+          "picks": 5,
+          "verified": 5,
+          "hits": 0,
+          "precision_conservative": 0.0,
+          "recall_valid": 0.0,
+          "days_with_hit": 0,
+          "days": 1
+        },
+        "10": {
+          "picks": 10,
+          "verified": 10,
+          "hits": 0,
+          "precision_conservative": 0.0,
+          "recall_valid": 0.0,
+          "days_with_hit": 0,
+          "days": 1
+        },
+        "20": {
+          "picks": 20,
+          "verified": 20,
+          "hits": 1,
+          "precision_conservative": 0.05,
+          "recall_valid": 0.25,
+          "days_with_hit": 1,
+          "days": 1
+        }
+      }
+    }
+  },
+  "holdout_23_28_retrospective": {
+    "up5": {
+      "n_candidates": 1394,
+      "n_valid": 1394,
+      "hits": 175,
+      "base_rate": 0.12553802008608322,
+      "auc": 0.7836446736200633,
+      "ap": 0.37460437238932565,
+      "brier": 0.09443533848903556,
+      "top": {
+        "1": {
+          "picks": 2,
+          "verified": 2,
+          "hits": 2,
+          "precision_conservative": 1.0,
+          "recall_valid": 0.011428571428571429,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "3": {
+          "picks": 6,
+          "verified": 6,
+          "hits": 5,
+          "precision_conservative": 0.8333333333333334,
+          "recall_valid": 0.02857142857142857,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "5": {
+          "picks": 10,
+          "verified": 10,
+          "hits": 6,
+          "precision_conservative": 0.6,
+          "recall_valid": 0.03428571428571429,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "10": {
+          "picks": 20,
+          "verified": 20,
+          "hits": 13,
+          "precision_conservative": 0.65,
+          "recall_valid": 0.07428571428571429,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "20": {
+          "picks": 40,
+          "verified": 40,
+          "hits": 24,
+          "precision_conservative": 0.6,
+          "recall_valid": 0.13714285714285715,
+          "days_with_hit": 2,
+          "days": 2
+        }
+      }
+    },
+    "up10": {
+      "n_candidates": 1394,
+      "n_valid": 1394,
+      "hits": 63,
+      "base_rate": 0.04519368723098996,
+      "auc": 0.8197321503106627,
+      "ap": 0.2443057261992145,
+      "brier": 0.03866707105491486,
+      "top": {
+        "1": {
+          "picks": 2,
+          "verified": 2,
+          "hits": 2,
+          "precision_conservative": 1.0,
+          "recall_valid": 0.031746031746031744,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "3": {
+          "picks": 6,
+          "verified": 6,
+          "hits": 3,
+          "precision_conservative": 0.5,
+          "recall_valid": 0.047619047619047616,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "5": {
+          "picks": 10,
+          "verified": 10,
+          "hits": 4,
+          "precision_conservative": 0.4,
+          "recall_valid": 0.06349206349206349,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "10": {
+          "picks": 20,
+          "verified": 20,
+          "hits": 7,
+          "precision_conservative": 0.35,
+          "recall_valid": 0.1111111111111111,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "20": {
+          "picks": 40,
+          "verified": 40,
+          "hits": 15,
+          "precision_conservative": 0.375,
+          "recall_valid": 0.23809523809523808,
+          "days_with_hit": 2,
+          "days": 2
+        }
+      }
+    },
+    "up15": {
+      "n_candidates": 1394,
+      "n_valid": 1394,
+      "hits": 40,
+      "base_rate": 0.028694404591104734,
+      "auc": 0.8215103397341211,
+      "ap": 0.22205652860561165,
+      "brier": 0.02530784982040054,
+      "top": {
+        "1": {
+          "picks": 2,
+          "verified": 2,
+          "hits": 1,
+          "precision_conservative": 0.5,
+          "recall_valid": 0.025,
+          "days_with_hit": 1,
+          "days": 2
+        },
+        "3": {
+          "picks": 6,
+          "verified": 6,
+          "hits": 2,
+          "precision_conservative": 0.3333333333333333,
+          "recall_valid": 0.05,
+          "days_with_hit": 1,
+          "days": 2
+        },
+        "5": {
+          "picks": 10,
+          "verified": 10,
+          "hits": 3,
+          "precision_conservative": 0.3,
+          "recall_valid": 0.075,
+          "days_with_hit": 1,
+          "days": 2
+        },
+        "10": {
+          "picks": 20,
+          "verified": 20,
+          "hits": 5,
+          "precision_conservative": 0.25,
+          "recall_valid": 0.125,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "20": {
+          "picks": 40,
+          "verified": 40,
+          "hits": 11,
+          "precision_conservative": 0.275,
+          "recall_valid": 0.275,
+          "days_with_hit": 2,
+          "days": 2
+        }
+      }
+    },
+    "ara": {
+      "n_candidates": 1394,
+      "n_valid": 1394,
+      "hits": 5,
+      "base_rate": 0.003586800573888092,
+      "auc": 0.9929445644348452,
+      "ap": 0.41282051282051285,
+      "brier": 0.0027566922691490956,
+      "top": {
+        "1": {
+          "picks": 2,
+          "verified": 2,
+          "hits": 1,
+          "precision_conservative": 0.5,
+          "recall_valid": 0.2,
+          "days_with_hit": 1,
+          "days": 2
+        },
+        "3": {
+          "picks": 6,
+          "verified": 6,
+          "hits": 1,
+          "precision_conservative": 0.16666666666666666,
+          "recall_valid": 0.2,
+          "days_with_hit": 1,
+          "days": 2
+        },
+        "5": {
+          "picks": 10,
+          "verified": 10,
+          "hits": 3,
+          "precision_conservative": 0.3,
+          "recall_valid": 0.6,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "10": {
+          "picks": 20,
+          "verified": 20,
+          "hits": 4,
+          "precision_conservative": 0.2,
+          "recall_valid": 0.8,
+          "days_with_hit": 2,
+          "days": 2
+        },
+        "20": {
+          "picks": 40,
+          "verified": 40,
+          "hits": 5,
+          "precision_conservative": 0.125,
+          "recall_valid": 1.0,
+          "days_with_hit": 2,
+          "days": 2
+        }
+      }
+    }
+  }
+}

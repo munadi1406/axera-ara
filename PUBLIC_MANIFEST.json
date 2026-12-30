@@ -1,0 +1,3035 @@
+[
+  {
+    "version": "v15-audit",
+    "path": "swing/v15-audit/gate.csv",
+    "sha256": "16e4c3d8b18770671c2f9fcf59c955e329dd56dca8f751beea0c026480fc378e",
+    "bytes": 283,
+    "archive": "AXERA-V15-Audit.zip",
+    "archive_path": "gate.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v15-audit",
+    "path": "swing/v15-audit/audit.py",
+    "sha256": "9dcc2bb328064621a31c8cdfaaf5540a98ff7d6778ad90d5f856429d092d5cb4",
+    "bytes": 5199,
+    "archive": "AXERA-V15-Audit.zip",
+    "archive_path": "audit.py",
+    "kind": "text"
+  },
+  {
+    "version": "v15-audit",
+    "path": "swing/v15-audit/base.py",
+    "sha256": "d757c30314eb6420aaec3558f4316bedf16f29cc79fa3f34dae8d5e6b50dfbd9",
+    "bytes": 672,
+    "archive": "AXERA-V15-Audit.zip",
+    "archive_path": "base.py",
+    "kind": "text"
+  },
+  {
+    "version": "v15-audit",
+    "path": "swing/v15-audit/fetch.py",
+    "sha256": "78f3c71723df65f6a898738a00d2a5e66d5cc13e474f1ced121c2c912b319a38",
+    "bytes": 787,
+    "archive": "AXERA-V15-Audit.zip",
+    "archive_path": "fetch.py",
+    "kind": "text"
+  },
+  {
+    "version": "v15-audit",
+    "path": "swing/v15-audit/gate.py",
+    "sha256": "f015e37fe7fc8e64ba6ea57c8d164bf73ff3f1f7c9e838be693a33d0567d9e17",
+    "bytes": 1087,
+    "archive": "AXERA-V15-Audit.zip",
+    "archive_path": "gate.py",
+    "kind": "text"
+  },
+  {
+    "version": "v15-audit",
+    "path": "swing/v15-audit/select_data.py",
+    "sha256": "94ab59b7439a3f25b1ba7ebb9a7db4ed2495b59998ccd9cca7776c0e373ab187",
+    "bytes": 870,
+    "archive": "AXERA-V15-Audit.zip",
+    "archive_path": "select_data.py",
+    "kind": "text"
+  },
+  {
+    "version": "v15-audit",
+    "path": "swing/v15-audit/README.md",
+    "sha256": "fbf1284823d0bd5bde44cbbe4dcb2111c41fca1fa64147fe7da77fafc91ce9bc",
+    "bytes": 3032,
+    "archive": "AXERA-V15-Audit.zip",
+    "archive_path": "README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v15",
+    "path": "swing/v15/README.md",
+    "sha256": "72601270e731a599230de67a0d10fce28c0d63627c5a26c25f8b1e2d6a05116c",
+    "bytes": 8352,
+    "archive": "AXERA-V15-Paper.zip",
+    "archive_path": "README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v15",
+    "path": "swing/v15/recorder.py",
+    "sha256": "fb37d888a265546ffecc061703f3b0f41cc014f221bfc12fe73906143fae5298",
+    "bytes": 10951,
+    "archive": "AXERA-V15-Paper.zip",
+    "archive_path": "recorder.py",
+    "kind": "text"
+  },
+  {
+    "version": "v15",
+    "path": "swing/v15/simulation.py",
+    "sha256": "ea3554050851bde26cfb1a819e6795f3a3ff778c729a1b9eb377ef6dbc79c0fe",
+    "bytes": 1737,
+    "archive": "AXERA-V15-Paper.zip",
+    "archive_path": "simulation.py",
+    "kind": "text"
+  },
+  {
+    "version": "v15",
+    "path": "swing/v15/test.py",
+    "sha256": "2573987a2d657ff9a1ac0d472e6222a8efafdc4ab2be91459d266dcc85bc8896",
+    "bytes": 3011,
+    "archive": "AXERA-V15-Paper.zip",
+    "archive_path": "test.py",
+    "kind": "text"
+  },
+  {
+    "version": "v15",
+    "path": "swing/v15/tests.txt",
+    "sha256": "ed0d6042bb8b7d6951cba8f0d6d9f0c1017a100f8f6c411ebc27473b44674017",
+    "bytes": 775,
+    "archive": "AXERA-V15-Paper.zip",
+    "archive_path": "tests.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v1",
+    "path": "models/v1/metrics.json",
+    "sha256": "046c9e017c67a7d9556bb28663dfd6738bddcaeeefb3e8332f3e2eeea7369594",
+    "bytes": 3755,
+    "archive": "Axera-ARA-Predictor-v1.zip",
+    "archive_path": "axera_ara_model/metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v1",
+    "path": "models/v1/model.joblib",
+    "sha256": "771201f36fca514f7503d1073d24bbb6649954290442c9af1a712d88e7220e72",
+    "bytes": 138837,
+    "archive": "Axera-ARA-Predictor-v1.zip",
+    "archive_path": "axera_ara_model/model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v1",
+    "path": "models/v1/requirements.txt",
+    "sha256": "8f6caa613515ffd6a3afed81fce3ffad83d14334b35bdd7e696439310c092641",
+    "bytes": 61,
+    "archive": "Axera-ARA-Predictor-v1.zip",
+    "archive_path": "axera_ara_model/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v1",
+    "path": "models/v1/README.md",
+    "sha256": "6a8b90847fcd7b59848a880b031639f8616571e3095618901ad13fab530182e8",
+    "bytes": 2917,
+    "archive": "Axera-ARA-Predictor-v1.zip",
+    "archive_path": "axera_ara_model/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v1",
+    "path": "models/v1/ara_model.py",
+    "sha256": "1b93582f0a79fde6f834ca4c6870eb7057dba9215ceb793dce6fc9e6168beef3",
+    "bytes": 9977,
+    "archive": "Axera-ARA-Predictor-v1.zip",
+    "archive_path": "axera_ara_model/ara_model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/README.md",
+    "sha256": "1280b9ba4c6845bfbeb8d4788851b939540420ccab5d80fcfdeb606f9812c3da",
+    "bytes": 5172,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/ensemble.py",
+    "sha256": "39e07123bfd9adb38a7a1046f87010b86ae85f968320fc0ab643ea6109354fed",
+    "bytes": 2997,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/ensemble.py",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/model.py",
+    "sha256": "db6e54e5495a1f3f307978aba1648066067a770c4dbff9460013f21c81e96169",
+    "bytes": 14367,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/model_v4.py",
+    "sha256": "3f0259a8aaa7c2926f3fd5eb4a845fb651c69d4a898097c7ce2e7a128de08682",
+    "bytes": 14986,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/model_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/output/ara_v4.joblib",
+    "sha256": "83959d28327e42bda89292bf9b8526bf7709b0e3a9470ba7cc7215d476c29bec",
+    "bytes": 412603,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/output/ara_v4.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/output/v3_reference/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/output/v3_reference/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/prepare.py",
+    "sha256": "479b34698e94131d2113374bcebc0d5f4e36d9cf45fc6071cd265a87dd40e50b",
+    "bytes": 1602,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/prepare.py",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/rank.py",
+    "sha256": "b54a65950f621f2cc28fa63cb2057ea0abcdc059099e0b87ccf3d08c1d67977c",
+    "bytes": 2906,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/rank.py",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/rebuild.py",
+    "sha256": "2f798bed81541647ecfae94c71846c59111f50e90f5bbe29d320e370f5b7793c",
+    "bytes": 1834,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/rebuild.py",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/report.py",
+    "sha256": "1e5d53746e229be750874d872aa5040b67b656af5eec093f3876ff84b043edf8",
+    "bytes": 2723,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/report.py",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/requirements.txt",
+    "sha256": "a8e788b641f9662a687782121299047daa9df21d6a5a75289d17b95bd260aeaf",
+    "bytes": 108,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/results/Axera-V10-Backtest.csv",
+    "sha256": "bc5cf86094a12fca1c37221d5186525c8ddf6ec9bad6143ef8436f3728616336",
+    "bytes": 9071,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/results/Axera-V10-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/results/calibration.csv",
+    "sha256": "b444f9c025359d51918f6ae5dee6a7b67dafeaa0f9689cae40a8c0c767605fa9",
+    "bytes": 13928,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/results/calibration.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/results/fold1.txt",
+    "sha256": "82b36c45693235fcfd48151c4aaf7ac517b7a1ba7ed9e974407cc59c8bca9762",
+    "bytes": 114512,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/results/fold1.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/results/paired.csv",
+    "sha256": "aceea10d81bc097ca637716379b3f0c0e0748910864fe2c6d22faa9b7bd46e71",
+    "bytes": 1322,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/results/paired.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/results/report.txt",
+    "sha256": "aecb8b16ef8fd55eb5e0cb6f74440f43996e93c9f033ce35aac7cc71bddd5386",
+    "bytes": 2377,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/results/report.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/score_v10.py",
+    "sha256": "e816944e950525b33ac712e29a66450472f5da67a5b9f99c6f75ea1be5bf33a2",
+    "bytes": 953,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/score_v10.py",
+    "kind": "text"
+  },
+  {
+    "version": "v10",
+    "path": "models/v10/test_v10.py",
+    "sha256": "6c6ff2553af94c7e859849f6d3ac7285a5cf6a48468502595dc1ec7d3cd110d7",
+    "bytes": 1733,
+    "archive": "Axera-ARA-Predictor-v10.zip",
+    "archive_path": "axera_v10/test_v10.py",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/README.md",
+    "sha256": "ab085968c47f99c73963f0caf62ac774565f2a350e55ece67d333fceeb074f7c",
+    "bytes": 4374,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/README_V8.md",
+    "sha256": "a822d8aee36fc243d0b1a9bde83ce063ae583ab3e4b2c6178a9fd409e175f977",
+    "bytes": 8344,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/README_V8.md",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/daily.py",
+    "sha256": "641e71433ffa374d11f125f4608c30f8de62e8a005dce3fbe971ab1719c80066",
+    "bytes": 3678,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/daily.py",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/diagnostics.py",
+    "sha256": "61c32e6835fd89ddb6e08956845450d4139f7d812df6fa046846bca445ff98f9",
+    "bytes": 2406,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/diagnostics.py",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/flow.py",
+    "sha256": "0f7c9e682a788f41f267324d2767d08e71bd36a78ed395fa2ece30bf4341b74f",
+    "bytes": 1635,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/flow.py",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/orderbook_v6.py",
+    "sha256": "47a0ee4322f33e7b3c135dcdbd64ebe5c707614d940502489f2c386bbab9cda9",
+    "bytes": 3177,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/orderbook_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/orderbook_v8.py",
+    "sha256": "193c98f65d022bc3bf9af48efc1c5b3acb25211915b9c35c26bc3e5ebd637bc8",
+    "bytes": 2419,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/orderbook_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/requirements.txt",
+    "sha256": "95f3be5f14b1c5df3429e677d5d4b67fbef46373ddd55d2ee791e1ee4b8e2e62",
+    "bytes": 47,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/results/Axera-V11-Backtest.csv",
+    "sha256": "638e3149ba5dce53c410711892ec574a3eda09863ff49e133be64cb9fb8ccbca",
+    "bytes": 735,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/results/Axera-V11-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/results/bootstrap.csv",
+    "sha256": "fee4f76cee047387285e1bffbb9d2a9d210b4c45ffbf059f520724a5eeab37e7",
+    "bytes": 430,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/results/bootstrap.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v11",
+    "path": "models/v11/test_v11.py",
+    "sha256": "90a82c576eaa82a2ea46cebddd61e356602547d90d19f1341deecda0501f3fdc",
+    "bytes": 2395,
+    "archive": "Axera-ARA-Predictor-v11.zip",
+    "archive_path": "axera_v11/test_v11.py",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/README.md",
+    "sha256": "50948a2e78a7bb614f46fd822bd7279c3d368bffeb32f29bf5d3c12dabc4be95",
+    "bytes": 4975,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/daily.py",
+    "sha256": "641e71433ffa374d11f125f4608c30f8de62e8a005dce3fbe971ab1719c80066",
+    "bytes": 3678,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/daily.py",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/evaluate.py",
+    "sha256": "b3d10b246f4527dc166de174df0b78db6cd2c2032e5482234e25ddb94e34c8bb",
+    "bytes": 2214,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/evaluate.py",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/kronos_run.py",
+    "sha256": "a13dbcf9ad6850262cb0b95d6c17996859804dd6309e07560e457b9dac1e16e9",
+    "bytes": 2230,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/kronos_run.py",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/opening.py",
+    "sha256": "a12c981be6ff2b3457e281c00765bcd005bbeec2e5e166483e6e3a62e7afd2bb",
+    "bytes": 1132,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/opening.py",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/requirements.txt",
+    "sha256": "95f3be5f14b1c5df3429e677d5d4b67fbef46373ddd55d2ee791e1ee4b8e2e62",
+    "bytes": 47,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/results/Axera-V12-Backtest.csv",
+    "sha256": "3de734763ff6cb274606b4c1fce68e6bf4ad6830e138c5467904e99e8f2b4cdb",
+    "bytes": 6498,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/results/Axera-V12-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/results/intervals.csv",
+    "sha256": "0d548062d82b32bae5c97099c24ec15f34c5bc5d8fe0eb1df467c5b7c2a6d6c6",
+    "bytes": 2613,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/results/intervals.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/results/sequence.csv",
+    "sha256": "b91e93d0c401819bc1e0a693182c4a741e0b1a8e9e5f3e244db5e40fef2c0824",
+    "bytes": 925,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/results/sequence.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/sequence.py",
+    "sha256": "cd7c00d919cd17508eb9ddd467b4637fe32e9d9dcdfbd9f640994d4f4d204e9d",
+    "bytes": 1259,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/sequence.py",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/test_v12.py",
+    "sha256": "fab9720cf00f0aa144189d4cfb70d6d8f250fed314cbe31cb6aa4c79459d3320",
+    "bytes": 1823,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/test_v12.py",
+    "kind": "text"
+  },
+  {
+    "version": "v12",
+    "path": "models/v12/v12.py",
+    "sha256": "4b79be32345e9b5b5f6fb712acb9abf48430e1bf0ecbb64daad35a1a91d3d95e",
+    "bytes": 3146,
+    "archive": "Axera-ARA-Predictor-v12.zip",
+    "archive_path": "axera_v12/v12.py",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/README.md",
+    "sha256": "3aaeb6455131a608f7dd6b9e465f9834e85a1373d53268ae123718451338129a",
+    "bytes": 5573,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/engine.py",
+    "sha256": "661c64d52a2b76f8675f7642ed560a170858357c6fadecdc36e5780e8bd899f9",
+    "bytes": 3731,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/engine.py",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/extract.py",
+    "sha256": "8d3f1dd6d432e5ede013eec18f918c784b19edc4b44839b1846471479de2fbe3",
+    "bytes": 1823,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/extract.py",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/report.py",
+    "sha256": "33988d00f55d5602af1dee46df52ec25e9bd45df8bdea740657ae240f94494ea",
+    "bytes": 2231,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/report.py",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/requirements.txt",
+    "sha256": "8f6caa613515ffd6a3afed81fce3ffad83d14334b35bdd7e696439310c092641",
+    "bytes": 61,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/results/Axera-V13-Backtest.csv",
+    "sha256": "f54970a13c6cbd3138fd53208dd1810d910429bc4e3a887ba861c4a493ce9122",
+    "bytes": 3922,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/results/Axera-V13-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/results/model_2026-10-27.joblib",
+    "sha256": "77c3283f3ec318aafa4d6e43c27c59e80937f13da4dfda99e733f09ca65ea05f",
+    "bytes": 382305,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/results/model_2026-10-27.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/results/model_2026-11-10.joblib",
+    "sha256": "2e9d645a2b31b1356aa33002a786787af105ebdad2d461a6b5384a81347ab480",
+    "bytes": 382305,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/results/model_2026-11-10.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/results/model_2026-11-24.joblib",
+    "sha256": "4cf8b3daebaec207a592e30e4ddbaf826c8ddb5f24d7e6e6a3bb374129ff1f40",
+    "bytes": 382305,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/results/model_2026-11-24.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/results/model_2026-12-08.joblib",
+    "sha256": "af798793bc36fb5f335cd3fd82f5405cbaab0d284be77a923866c4cf9af32c0c",
+    "bytes": 382305,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/results/model_2026-12-08.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/results/quality.csv",
+    "sha256": "4436e0373915e6786b1c16847cb3ddde82c9069747b70b8226f30229a8e3226d",
+    "bytes": 1507,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/results/quality.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/results/report.txt",
+    "sha256": "40c7ba2e48b519dbb3376d6a0420ddb59381cac63b5d0f51dd874167c9eb576f",
+    "bytes": 4117,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/results/report.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/results/summary_metrics.csv",
+    "sha256": "598853b9eb40e510645769db652b7d1372f9ae3cd3e26e0e71ae8b6160b4a355",
+    "bytes": 481,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/results/summary_metrics.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/results/timing.csv",
+    "sha256": "f73000b3966841e6c8c6fb4ed1416a8655ac4daf3ac8672a2ae3c8115ebd6cee",
+    "bytes": 942,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/results/timing.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/test_engine.py",
+    "sha256": "8174328abcd309df768dfe3c4271798e8e012823641a42f65582e90ebd30f8d7",
+    "bytes": 2146,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/test_engine.py",
+    "kind": "text"
+  },
+  {
+    "version": "v13",
+    "path": "models/v13/train.py",
+    "sha256": "8e9cf11cec333c523ea88cedfa6120754c373c93659798e7a4be065d1cce396c",
+    "bytes": 2362,
+    "archive": "Axera-ARA-Predictor-v13.zip",
+    "archive_path": "axera_v13/train.py",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/README.md",
+    "sha256": "4392089d3bdf47f2cb3e8c9ffddf12a7ca9ec09443e7babe010b6dcf87049dd0",
+    "bytes": 5231,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/audit.py",
+    "sha256": "c654340c095ad370e237a74c6558ae79101c28d3b5acbe01ab4f05588c1301fc",
+    "bytes": 926,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/audit.py",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/engine.py",
+    "sha256": "661c64d52a2b76f8675f7642ed560a170858357c6fadecdc36e5780e8bd899f9",
+    "bytes": 3731,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/engine.py",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/evaluate.py",
+    "sha256": "8a199aa62616cf2ae51cd84ebe76cc9a51ddc5ab24b221eff2595f6b074dbb9a",
+    "bytes": 3160,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/evaluate.py",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/extract.py",
+    "sha256": "1dfd253a94ed112e84051ca6b855a951a4d4f3d31f4c6a397cac267f0f07c08e",
+    "bytes": 1823,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/extract.py",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/requirements.txt",
+    "sha256": "95f3be5f14b1c5df3429e677d5d4b67fbef46373ddd55d2ee791e1ee4b8e2e62",
+    "bytes": 47,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/results/Axera-V14-Backtest.csv",
+    "sha256": "571e9424baa1fcc8b02ea22bad2b1404fb56c72191d59f8eaf3e4e1795f4d694",
+    "bytes": 2246,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/results/Axera-V14-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/results/costs.csv",
+    "sha256": "35763b585743486b635cd64b0a35e1be1028a2bf614f1186f48a1f8e97e02f61",
+    "bytes": 264,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/results/costs.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/results/grid_summary.csv",
+    "sha256": "fdb00ae45cb95c9af0cdd3fe49a213fa4d5bebaeb59ed4f363bd7ae09e4723bb",
+    "bytes": 20282,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/results/grid_summary.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/results/selection.csv",
+    "sha256": "6574cd6f1b72d1bb6f0c1edfa011d881aaac9953805813084b45307e938936ff",
+    "bytes": 957,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/results/selection.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/strategy.py",
+    "sha256": "344d8a2f4a86c2167a59b8c142af526525cf2449e6409efa106a9298245ce298",
+    "bytes": 3455,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/strategy.py",
+    "kind": "text"
+  },
+  {
+    "version": "v14",
+    "path": "models/v14/test_strategy.py",
+    "sha256": "f50c4984ac0fc66c251c21dcef49a3481b0165028694f0ea40e8806d3597bb67",
+    "bytes": 2192,
+    "archive": "Axera-ARA-Predictor-v14.zip",
+    "archive_path": "axera_v14/test_strategy.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/README.md",
+    "sha256": "0a51a858520f1f9587457953ff52ec483262c3ae40a4f4fb010fbe5ce2503723",
+    "bytes": 6769,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/ara.joblib",
+    "sha256": "c3d096601b87b254a903f09a55acb54cfca002aaf54305347a1f655f32b71bcb",
+    "bytes": 102685,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/ara.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/ara_model.py",
+    "sha256": "74e7f3067aab7bb4705168472ecfca33411acd931561e8cbe797f8e6425b58dc",
+    "bytes": 9989,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/ara_model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/audit.py",
+    "sha256": "b9b1a91e06c5f6c3ec2322453b9225cffea96396fe17766d3780893c512f444b",
+    "bytes": 968,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/audit.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/check_models.py",
+    "sha256": "f3c27a56035f82c26667ac1617794322693ad68d17e3c251106c142825b5474f",
+    "bytes": 537,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/check_models.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/export.py",
+    "sha256": "efd342252d79abfc5cd3e98950859072252e0a08f69d54edd24786316e40a446",
+    "bytes": 847,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/export.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/kronos_check.py",
+    "sha256": "e511cd2b66527d255a07729efb3a53e608527c07112649770545519cc14f38e2",
+    "bytes": 2199,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/kronos_check.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/metrics.json",
+    "sha256": "046c9e017c67a7d9556bb28663dfd6738bddcaeeefb3e8332f3e2eeea7369594",
+    "bytes": 3755,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/model.joblib",
+    "sha256": "771201f36fca514f7503d1073d24bbb6649954290442c9af1a712d88e7220e72",
+    "bytes": 138837,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/requirements.txt",
+    "sha256": "c239202ecb3808913bcb64d34d356be8ede026204cadb6f85667aaaa9671c547",
+    "bytes": 111,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/scalp.joblib",
+    "sha256": "7bc6f24c2ce5f0fb433672bd0966abd46158a1c2b4bdd474f9d3d9e3fbe7d30b",
+    "bytes": 1952,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/scalp.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/scalp.py",
+    "sha256": "5e34eae8592030a9a909c8154935c60a6669bc18eeeaf8f5ae8763f8ad3c93d0",
+    "bytes": 3683,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/scalp.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/scalp_metrics.json",
+    "sha256": "57ca5876d6a13e6f3c8f6a00beb7956857f435944c3c239e90b7d5beb2eb86d2",
+    "bytes": 652,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/scalp_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/sensitivity.py",
+    "sha256": "ad69a9d66bd7ee4335efd428eb5495b3677901cef5e2eb31f76584656580942c",
+    "bytes": 1671,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/sensitivity.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/summary.py",
+    "sha256": "b8f0e0146b14a80bffedb3596391999862f0f9c8f02012e95ce2c274ed25468a",
+    "bytes": 472,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/summary.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/train.py",
+    "sha256": "0f816275b4014d59ee3eb8b679e8b61fe16a186099db62b4435ff4d7a50a1ba8",
+    "bytes": 5642,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/train.py",
+    "kind": "text"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/up10.joblib",
+    "sha256": "8cc4b2398a742daec1ca8fe4673b9942f661619de56dd55d4a7f26003d19f3d2",
+    "bytes": 104421,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/up10.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/up5.joblib",
+    "sha256": "587e57d25b2660edf71d77a74ab8f990799521b2cb04b0c4d634e9fb2e504d28",
+    "bytes": 102679,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/up5.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/verify.py",
+    "sha256": "5615ca19eb08021d667d9fdc615c48645998a7d9fb84f6d0b6be3149a6ec601b",
+    "bytes": 984,
+    "archive": "Axera-ARA-Predictor-v2.zip",
+    "archive_path": "v2/verify.py",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/README.md",
+    "sha256": "1167145beac1722b00a8ed511206b00dda4fedd3bc3aeb6c2e18fc24d269df70",
+    "bytes": 7835,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/REPORT.md",
+    "sha256": "11001b6d44607c09ccc961dd42c85cf5a8c1884ce5f693247f0d1f294ffc90bb",
+    "bytes": 2670,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/REPORT.md",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/intraday.py",
+    "sha256": "1780b639928c47c55e318f995cf32d074e5f1d114060c6c26ce030f7112acaee",
+    "bytes": 7920,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/intraday.py",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/kronos_adapter.py",
+    "sha256": "f6d9c11500a034b58f95ab1f87d51a9f1c03c0430ef696feb4cbe96e49424100",
+    "bytes": 2512,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/kronos_adapter.py",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/ledger.py",
+    "sha256": "437ff62195f5157b8dce7741ad6c665213ee0284744ce8b1b09c22318c46da3c",
+    "bytes": 2718,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/ledger.py",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/model.py",
+    "sha256": "db6e54e5495a1f3f307978aba1648066067a770c4dbff9460013f21c81e96169",
+    "bytes": 14367,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/output/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/output/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/output/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/output/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/output/intraday_metrics.json",
+    "sha256": "0e5f1b2cc22d647cad5526ca4f0aa940c750b5df4b9e8c0c66c612a165b7abe6",
+    "bytes": 4598,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/output/intraday_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/output/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/output/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/output/metrics.json",
+    "sha256": "cf4aea9eca3d5d8f5576d18345cb66ccab0c10fdf9ae474990739c0558049079",
+    "bytes": 25646,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/output/metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/output/paired_common.json",
+    "sha256": "7b851847631daecb1d3f3203a49ad3314469a053b8710d00359f910f63856445",
+    "bytes": 507,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/output/paired_common.json",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/refresh.py",
+    "sha256": "47074eaa06fa3d38ae946b5da474afbf26f98aeb25a68b1c527415832f65d9d5",
+    "bytes": 2537,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/refresh.py",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/requirements.txt",
+    "sha256": "8f6caa613515ffd6a3afed81fce3ffad83d14334b35bdd7e696439310c092641",
+    "bytes": 61,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/score_opening.py",
+    "sha256": "f0f69a79b1e7d5f14e3c68e4a2ff7cd68e1231d1fadf17d67361622e7eec4d6e",
+    "bytes": 5064,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/score_opening.py",
+    "kind": "text"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/test_model.py",
+    "sha256": "205be0af12bad0abdc643bad615d056ea0b7043df9b52e617db1c3a5e21849af",
+    "bytes": 1439,
+    "archive": "Axera-ARA-Predictor-v3.zip",
+    "archive_path": "v3/test_model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/README.md",
+    "sha256": "676ad8963b4ea6bd7a3b5813376666560a2994dfa54d3bd310629eb23676c5ed",
+    "bytes": 6539,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/REPORT.md",
+    "sha256": "9ed8f53daa9cc81cf638fd7a74cb6c373bc44b0eb1652dd061e6c2d397c0b534",
+    "bytes": 2244,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/REPORT.md",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/intraday.py",
+    "sha256": "1780b639928c47c55e318f995cf32d074e5f1d114060c6c26ce030f7112acaee",
+    "bytes": 7920,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/intraday.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/kronos_adapter.py",
+    "sha256": "f6d9c11500a034b58f95ab1f87d51a9f1c03c0430ef696feb4cbe96e49424100",
+    "bytes": 2512,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/kronos_adapter.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/ledger.py",
+    "sha256": "437ff62195f5157b8dce7741ad6c665213ee0284744ce8b1b09c22318c46da3c",
+    "bytes": 2718,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/ledger.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/ledger_v4.py",
+    "sha256": "73c88164f65189b6fbe7d0bea4b4a42cf2c9edbf8ff01cf3fd1e5dd783ae76a3",
+    "bytes": 7226,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/ledger_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/model.py",
+    "sha256": "db6e54e5495a1f3f307978aba1648066067a770c4dbff9460013f21c81e96169",
+    "bytes": 14367,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/model_v4.py",
+    "sha256": "3f0259a8aaa7c2926f3fd5eb4a845fb651c69d4a898097c7ce2e7a128de08682",
+    "bytes": 14986,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/model_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/ara_v4.joblib",
+    "sha256": "83959d28327e42bda89292bf9b8526bf7709b0e3a9470ba7cc7215d476c29bec",
+    "bytes": 412603,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/ara_v4.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/v3_reference/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/v3_reference/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/v3_reference/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/v3_reference/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/v3_reference/intraday_metrics.json",
+    "sha256": "0e5f1b2cc22d647cad5526ca4f0aa940c750b5df4b9e8c0c66c612a165b7abe6",
+    "bytes": 4598,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/v3_reference/intraday_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/v3_reference/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/v3_reference/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/v3_reference/metrics.json",
+    "sha256": "cf4aea9eca3d5d8f5576d18345cb66ccab0c10fdf9ae474990739c0558049079",
+    "bytes": 25646,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/v3_reference/metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/v4_benchmark_model.joblib",
+    "sha256": "a496d194d92a517cc86f96be3e72b9a3d20f64ea73c2e84b262c589afdf28d4e",
+    "bytes": 411292,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/v4_benchmark_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/output/v4_metrics.json",
+    "sha256": "05298527cd4c17ba104ffc1794fe82a71f7f099836a6cba9599f8e1241efd763",
+    "bytes": 30624,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/output/v4_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/refresh.py",
+    "sha256": "47074eaa06fa3d38ae946b5da474afbf26f98aeb25a68b1c527415832f65d9d5",
+    "bytes": 2537,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/refresh.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/requirements.txt",
+    "sha256": "8f6caa613515ffd6a3afed81fce3ffad83d14334b35bdd7e696439310c092641",
+    "bytes": 61,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/score_opening.py",
+    "sha256": "f0f69a79b1e7d5f14e3c68e4a2ff7cd68e1231d1fadf17d67361622e7eec4d6e",
+    "bytes": 5064,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/score_opening.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/test_model.py",
+    "sha256": "205be0af12bad0abdc643bad615d056ea0b7043df9b52e617db1c3a5e21849af",
+    "bytes": 1439,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/test_model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v4",
+    "path": "models/v4/test_v4.py",
+    "sha256": "3624070ad77e4ae7550082c243d0443b0ef7c2cd5c5723cf0b1da2eab379f00c",
+    "bytes": 2099,
+    "archive": "Axera-ARA-Predictor-v4.zip",
+    "archive_path": "v4/test_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/README.md",
+    "sha256": "0f26681485145c987440f1c1c5f38c3935c94a9bd6e2bedd14b00c2cc0c97cc7",
+    "bytes": 5649,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/REPORT.md",
+    "sha256": "b9eed47be0a49e4071f5cbd10cbe19aeeeeca25f4fea42e235d7e016bd387379",
+    "bytes": 2580,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/REPORT.md",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/intraday.py",
+    "sha256": "1780b639928c47c55e318f995cf32d074e5f1d114060c6c26ce030f7112acaee",
+    "bytes": 7920,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/intraday.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/intraday_v5.py",
+    "sha256": "ebda27256c11fcff567c20ea05ed0a149cb67c796a016b7e36d02448a6cdc142",
+    "bytes": 10406,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/intraday_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/kronos_adapter.py",
+    "sha256": "f6d9c11500a034b58f95ab1f87d51a9f1c03c0430ef696feb4cbe96e49424100",
+    "bytes": 2512,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/kronos_adapter.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/ledger_opening_v5.py",
+    "sha256": "a4c617bd5691b0bb139f7d2d58e79faeb7cf90489c63bc2443131eae2d92cca2",
+    "bytes": 3269,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/ledger_opening_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/ledger_v4.py",
+    "sha256": "73c88164f65189b6fbe7d0bea4b4a42cf2c9edbf8ff01cf3fd1e5dd783ae76a3",
+    "bytes": 7226,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/ledger_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/model.py",
+    "sha256": "db6e54e5495a1f3f307978aba1648066067a770c4dbff9460013f21c81e96169",
+    "bytes": 14367,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/model_v4.py",
+    "sha256": "3f0259a8aaa7c2926f3fd5eb4a845fb651c69d4a898097c7ce2e7a128de08682",
+    "bytes": 14986,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/model_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/ara_v4.joblib",
+    "sha256": "83959d28327e42bda89292bf9b8526bf7709b0e3a9470ba7cc7215d476c29bec",
+    "bytes": 412603,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/ara_v4.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/intraday_v5.joblib",
+    "sha256": "d9fd5959a595b50fb6caeeb9c49846d12e53f35f2f70f5418f3fa1cd6296e770",
+    "bytes": 5016,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/intraday_v5.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/intraday_v5_metrics.json",
+    "sha256": "378a0cdab947cc8a4dfd47148536bae6bbcec7ac5894f728794a184769598d56",
+    "bytes": 26773,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/intraday_v5_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/v3_reference/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/v3_reference/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/v3_reference/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/v3_reference/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/v3_reference/intraday_metrics.json",
+    "sha256": "0e5f1b2cc22d647cad5526ca4f0aa940c750b5df4b9e8c0c66c612a165b7abe6",
+    "bytes": 4598,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/v3_reference/intraday_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/v3_reference/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/v3_reference/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/v3_reference/metrics.json",
+    "sha256": "cf4aea9eca3d5d8f5576d18345cb66ccab0c10fdf9ae474990739c0558049079",
+    "bytes": 25646,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/v3_reference/metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/v4_benchmark_model.joblib",
+    "sha256": "a496d194d92a517cc86f96be3e72b9a3d20f64ea73c2e84b262c589afdf28d4e",
+    "bytes": 411292,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/v4_benchmark_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/output/v4_metrics.json",
+    "sha256": "05298527cd4c17ba104ffc1794fe82a71f7f099836a6cba9599f8e1241efd763",
+    "bytes": 30624,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/output/v4_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/refresh.py",
+    "sha256": "47074eaa06fa3d38ae946b5da474afbf26f98aeb25a68b1c527415832f65d9d5",
+    "bytes": 2537,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/refresh.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/requirements.txt",
+    "sha256": "8f6caa613515ffd6a3afed81fce3ffad83d14334b35bdd7e696439310c092641",
+    "bytes": 61,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/score_opening.py",
+    "sha256": "f0f69a79b1e7d5f14e3c68e4a2ff7cd68e1231d1fadf17d67361622e7eec4d6e",
+    "bytes": 5064,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/score_opening.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/score_v5.py",
+    "sha256": "5f8a0747eb34be98bf2d9eb0e6d0fab1961a232148017972b1918b8dae586d5f",
+    "bytes": 6278,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/score_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/test_model.py",
+    "sha256": "205be0af12bad0abdc643bad615d056ea0b7043df9b52e617db1c3a5e21849af",
+    "bytes": 1439,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/test_model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/test_v4.py",
+    "sha256": "3624070ad77e4ae7550082c243d0443b0ef7c2cd5c5723cf0b1da2eab379f00c",
+    "bytes": 2099,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/test_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/test_v5.py",
+    "sha256": "8fe3f6408ab904b72a3aba217f9e1974ef9a8f548d0dc6f8846db2e9de9f04c6",
+    "bytes": 1969,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "v5/test_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v5",
+    "path": "models/v5/Axera-V5-Opening-Backtest.csv",
+    "sha256": "69298a1c9da4897cc8ee70a048b81747ecadb7b4be5ed8e79ff2568255b4668d",
+    "bytes": 985,
+    "archive": "Axera-ARA-Predictor-v5.zip",
+    "archive_path": "Axera-V5-Opening-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/README.md",
+    "sha256": "aa10a5984634ab742d04a47efac3337c359b0199e3f054ec7c6562d1e74a80c9",
+    "bytes": 6049,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/REPORT.md",
+    "sha256": "e481be0d9164a73b7a75c78df757169aa721937a7ca55be02fd546b49faefb29",
+    "bytes": 1659,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/REPORT.md",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/intraday.py",
+    "sha256": "1780b639928c47c55e318f995cf32d074e5f1d114060c6c26ce030f7112acaee",
+    "bytes": 7920,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/intraday.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/intraday_v5.py",
+    "sha256": "ebda27256c11fcff567c20ea05ed0a149cb67c796a016b7e36d02448a6cdc142",
+    "bytes": 10406,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/intraday_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/kronos_adapter.py",
+    "sha256": "f6d9c11500a034b58f95ab1f87d51a9f1c03c0430ef696feb4cbe96e49424100",
+    "bytes": 2512,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/kronos_adapter.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/ledger_opening_v5.py",
+    "sha256": "a4c617bd5691b0bb139f7d2d58e79faeb7cf90489c63bc2443131eae2d92cca2",
+    "bytes": 3269,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/ledger_opening_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/ledger_opening_v6.py",
+    "sha256": "8c5359f718b1c2a738dc0d66b6b6709ff59cfe994ca184b8a9672983530ade39",
+    "bytes": 3287,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/ledger_opening_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/ledger_v4.py",
+    "sha256": "73c88164f65189b6fbe7d0bea4b4a42cf2c9edbf8ff01cf3fd1e5dd783ae76a3",
+    "bytes": 7226,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/ledger_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/model.py",
+    "sha256": "db6e54e5495a1f3f307978aba1648066067a770c4dbff9460013f21c81e96169",
+    "bytes": 14367,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/model_v4.py",
+    "sha256": "3f0259a8aaa7c2926f3fd5eb4a845fb651c69d4a898097c7ce2e7a128de08682",
+    "bytes": 14986,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/model_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/model_v6.py",
+    "sha256": "275b94a269cdfa5fa636652b72575f7bfd1190935dc26f8f1fbbf93392eeff40",
+    "bytes": 9804,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/model_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/orderbook_v6.py",
+    "sha256": "47a0ee4322f33e7b3c135dcdbd64ebe5c707614d940502489f2c386bbab9cda9",
+    "bytes": 3177,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/orderbook_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/ara_v4.joblib",
+    "sha256": "83959d28327e42bda89292bf9b8526bf7709b0e3a9470ba7cc7215d476c29bec",
+    "bytes": 412603,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/ara_v4.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/intraday_v5.joblib",
+    "sha256": "d9fd5959a595b50fb6caeeb9c49846d12e53f35f2f70f5418f3fa1cd6296e770",
+    "bytes": 5016,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/intraday_v5.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/intraday_v5_metrics.json",
+    "sha256": "378a0cdab947cc8a4dfd47148536bae6bbcec7ac5894f728794a184769598d56",
+    "bytes": 26773,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/intraday_v5_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/v3_reference/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/v3_reference/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/v3_reference/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/v3_reference/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/v3_reference/intraday_metrics.json",
+    "sha256": "0e5f1b2cc22d647cad5526ca4f0aa940c750b5df4b9e8c0c66c612a165b7abe6",
+    "bytes": 4598,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/v3_reference/intraday_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/v3_reference/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/v3_reference/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/v3_reference/metrics.json",
+    "sha256": "cf4aea9eca3d5d8f5576d18345cb66ccab0c10fdf9ae474990739c0558049079",
+    "bytes": 25646,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/v3_reference/metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/v4_benchmark_model.joblib",
+    "sha256": "a496d194d92a517cc86f96be3e72b9a3d20f64ea73c2e84b262c589afdf28d4e",
+    "bytes": 411292,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/v4_benchmark_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/v4_metrics.json",
+    "sha256": "05298527cd4c17ba104ffc1794fe82a71f7f099836a6cba9599f8e1241efd763",
+    "bytes": 30624,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/v4_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/v6_metrics.json",
+    "sha256": "1fbb95d8f6d41bf4171a8cc069845b32dadfa9d5659639b763676f5bede8c8b3",
+    "bytes": 26648,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/v6_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/output/v6_models.joblib",
+    "sha256": "f7e65dd3c50b6d80f962f2eaec9f31c3a7b999517da7d3e470d4a35ac1b2934a",
+    "bytes": 285361,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/output/v6_models.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/refresh.py",
+    "sha256": "47074eaa06fa3d38ae946b5da474afbf26f98aeb25a68b1c527415832f65d9d5",
+    "bytes": 2537,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/refresh.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/requirements.txt",
+    "sha256": "8f6caa613515ffd6a3afed81fce3ffad83d14334b35bdd7e696439310c092641",
+    "bytes": 61,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/score_opening.py",
+    "sha256": "f0f69a79b1e7d5f14e3c68e4a2ff7cd68e1231d1fadf17d67361622e7eec4d6e",
+    "bytes": 5064,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/score_opening.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/score_v5.py",
+    "sha256": "5f8a0747eb34be98bf2d9eb0e6d0fab1961a232148017972b1918b8dae586d5f",
+    "bytes": 6278,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/score_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/score_v6.py",
+    "sha256": "b71572556f202a90fde0122eeed9309ea3f7380f2486750a852e0944e4bc5e1d",
+    "bytes": 7040,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/score_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/test_model.py",
+    "sha256": "205be0af12bad0abdc643bad615d056ea0b7043df9b52e617db1c3a5e21849af",
+    "bytes": 1439,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/test_model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/test_v4.py",
+    "sha256": "3624070ad77e4ae7550082c243d0443b0ef7c2cd5c5723cf0b1da2eab379f00c",
+    "bytes": 2099,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/test_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/test_v5.py",
+    "sha256": "8fe3f6408ab904b72a3aba217f9e1974ef9a8f548d0dc6f8846db2e9de9f04c6",
+    "bytes": 1969,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/test_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/test_v6.py",
+    "sha256": "14e1e264e0f9c705f9e790f11751169165709015b7eca0644cc88a27dd0d8439",
+    "bytes": 2126,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "v6/test_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v6",
+    "path": "models/v6/Axera-V6-Economic-Backtest.csv",
+    "sha256": "783446648a906aca1d6e4c4a18e70a97e846b96e823a2e91f38498a1eb6a55d9",
+    "bytes": 543,
+    "archive": "Axera-ARA-Predictor-v6.zip",
+    "archive_path": "Axera-V6-Economic-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/intraday.py",
+    "sha256": "1780b639928c47c55e318f995cf32d074e5f1d114060c6c26ce030f7112acaee",
+    "bytes": 7920,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/intraday.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output_v7/daily_v7.joblib",
+    "sha256": "cc0b3211818136de92a2ed95227ca74659db0bdb50e83fcfec4c8de478ef5763",
+    "bytes": 502458,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output_v7/daily_v7.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output_v7/intraday_metrics.json",
+    "sha256": "c55edcbf4da1a1ea2d6b684358780aeab265c04c95e9bfe4f23435878e77361e",
+    "bytes": 12387,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output_v7/intraday_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output_v7/daily_metrics.json",
+    "sha256": "1e80de52ab454d0adb8299442afc24284345780045068a9e7ec126d3f042b92d",
+    "bytes": 20255,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output_v7/daily_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output_v7/intraday_v7.joblib",
+    "sha256": "0a4d801f7af65d8380b1f6a1b242e516e3e4da2e66b8b497e149426869bb6c70",
+    "bytes": 358315,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output_v7/intraday_v7.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output_v7/Axera-V7-Backtest.csv",
+    "sha256": "f812192e9ff68208f459600500b1608a03a09e5b89b1074d1024a36aa9c6d73e",
+    "bytes": 2551,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output_v7/Axera-V7-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/model_v4.py",
+    "sha256": "3f0259a8aaa7c2926f3fd5eb4a845fb651c69d4a898097c7ce2e7a128de08682",
+    "bytes": 14986,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/model_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/ledger_opening_v5.py",
+    "sha256": "a4c617bd5691b0bb139f7d2d58e79faeb7cf90489c63bc2443131eae2d92cca2",
+    "bytes": 3269,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/ledger_opening_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/orderbook_v6.py",
+    "sha256": "47a0ee4322f33e7b3c135dcdbd64ebe5c707614d940502489f2c386bbab9cda9",
+    "bytes": 3177,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/orderbook_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/ledger_v7.py",
+    "sha256": "be24ce3c43f91dc7d9d6ead7437ed7cd63224860f08a85f7947d20257b9e67fa",
+    "bytes": 1504,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/ledger_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/test_v7.py",
+    "sha256": "163908e403066b1dc1c042f9fd1e9a1e25474a43315ca820c86f6c925f95db6d",
+    "bytes": 3559,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/test_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/intraday_v5_metrics.json",
+    "sha256": "378a0cdab947cc8a4dfd47148536bae6bbcec7ac5894f728794a184769598d56",
+    "bytes": 26773,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/intraday_v5_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/intraday_v5.joblib",
+    "sha256": "d9fd5959a595b50fb6caeeb9c49846d12e53f35f2f70f5418f3fa1cd6296e770",
+    "bytes": 5016,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/intraday_v5.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/v3_reference/metrics.json",
+    "sha256": "cf4aea9eca3d5d8f5576d18345cb66ccab0c10fdf9ae474990739c0558049079",
+    "bytes": 25646,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/v3_reference/metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/v3_reference/intraday_metrics.json",
+    "sha256": "0e5f1b2cc22d647cad5526ca4f0aa940c750b5df4b9e8c0c66c612a165b7abe6",
+    "bytes": 4598,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/v3_reference/intraday_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/v3_reference/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/v3_reference/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/v3_reference/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/v3_reference/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/v3_reference/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/v3_reference/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/v4_metrics.json",
+    "sha256": "05298527cd4c17ba104ffc1794fe82a71f7f099836a6cba9599f8e1241efd763",
+    "bytes": 30624,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/v4_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/v6_models.joblib",
+    "sha256": "f7e65dd3c50b6d80f962f2eaec9f31c3a7b999517da7d3e470d4a35ac1b2934a",
+    "bytes": 285361,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/v6_models.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/v6_metrics.json",
+    "sha256": "1fbb95d8f6d41bf4171a8cc069845b32dadfa9d5659639b763676f5bede8c8b3",
+    "bytes": 26648,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/v6_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/ara_v4.joblib",
+    "sha256": "83959d28327e42bda89292bf9b8526bf7709b0e3a9470ba7cc7215d476c29bec",
+    "bytes": 412603,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/ara_v4.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/v4_benchmark_model.joblib",
+    "sha256": "a496d194d92a517cc86f96be3e72b9a3d20f64ea73c2e84b262c589afdf28d4e",
+    "bytes": 411292,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/v4_benchmark_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/output/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/output/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/README.md",
+    "sha256": "aa10a5984634ab742d04a47efac3337c359b0199e3f054ec7c6562d1e74a80c9",
+    "bytes": 6049,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/score_v7.py",
+    "sha256": "747026581c167dbb3a21da8c51ddb6a9c793e22078516312a47e0e5862ce9e43",
+    "bytes": 3051,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/score_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/refresh.py",
+    "sha256": "47074eaa06fa3d38ae946b5da474afbf26f98aeb25a68b1c527415832f65d9d5",
+    "bytes": 2537,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/refresh.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/kronos_adapter.py",
+    "sha256": "f6d9c11500a034b58f95ab1f87d51a9f1c03c0430ef696feb4cbe96e49424100",
+    "bytes": 2512,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/kronos_adapter.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/test_model.py",
+    "sha256": "205be0af12bad0abdc643bad615d056ea0b7043df9b52e617db1c3a5e21849af",
+    "bytes": 1439,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/test_model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/score_opening.py",
+    "sha256": "f0f69a79b1e7d5f14e3c68e4a2ff7cd68e1231d1fadf17d67361622e7eec4d6e",
+    "bytes": 5064,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/score_opening.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/test_v5.py",
+    "sha256": "8fe3f6408ab904b72a3aba217f9e1974ef9a8f548d0dc6f8846db2e9de9f04c6",
+    "bytes": 1969,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/test_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/model_v6.py",
+    "sha256": "275b94a269cdfa5fa636652b72575f7bfd1190935dc26f8f1fbbf93392eeff40",
+    "bytes": 9804,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/model_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/score_v5.py",
+    "sha256": "5f8a0747eb34be98bf2d9eb0e6d0fab1961a232148017972b1918b8dae586d5f",
+    "bytes": 6278,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/score_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/test_v4.py",
+    "sha256": "3624070ad77e4ae7550082c243d0443b0ef7c2cd5c5723cf0b1da2eab379f00c",
+    "bytes": 2099,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/test_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/intraday_v5.py",
+    "sha256": "ebda27256c11fcff567c20ea05ed0a149cb67c796a016b7e36d02448a6cdc142",
+    "bytes": 10406,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/intraday_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/finalize_v7.py",
+    "sha256": "d7762d49b5b6f7098123346d17810b7c5ffeae25b967cfb8cc1dcc829bb9a28b",
+    "bytes": 3939,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/finalize_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/test_v6.py",
+    "sha256": "14e1e264e0f9c705f9e790f11751169165709015b7eca0644cc88a27dd0d8439",
+    "bytes": 2126,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/test_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/score_v6.py",
+    "sha256": "b71572556f202a90fde0122eeed9309ea3f7380f2486750a852e0944e4bc5e1d",
+    "bytes": 7040,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/score_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/ledger_v4.py",
+    "sha256": "73c88164f65189b6fbe7d0bea4b4a42cf2c9edbf8ff01cf3fd1e5dd783ae76a3",
+    "bytes": 7226,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/ledger_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/model_v7.py",
+    "sha256": "0d46a46ed6370f85939ac8a87f1c151efbb7be8ac2d684ec77d3a10224760e9d",
+    "bytes": 14399,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/model_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/model.py",
+    "sha256": "db6e54e5495a1f3f307978aba1648066067a770c4dbff9460013f21c81e96169",
+    "bytes": 14367,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/requirements.txt",
+    "sha256": "8f6caa613515ffd6a3afed81fce3ffad83d14334b35bdd7e696439310c092641",
+    "bytes": 61,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/ledger_opening_v6.py",
+    "sha256": "8c5359f718b1c2a738dc0d66b6b6709ff59cfe994ca184b8a9672983530ade39",
+    "bytes": 3287,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/ledger_opening_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/README_V7.md",
+    "sha256": "dfc9307709e70c46fd6dfab4ac160c35d40779fe527e200a2f69b25136f3e99e",
+    "bytes": 7588,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/README_V7.md",
+    "kind": "text"
+  },
+  {
+    "version": "v7",
+    "path": "models/v7/REPORT.md",
+    "sha256": "e481be0d9164a73b7a75c78df757169aa721937a7ca55be02fd546b49faefb29",
+    "bytes": 1659,
+    "archive": "Axera-ARA-Predictor-v7.zip",
+    "archive_path": "v6/REPORT.md",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/intraday.py",
+    "sha256": "1780b639928c47c55e318f995cf32d074e5f1d114060c6c26ce030f7112acaee",
+    "bytes": 7920,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/intraday.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output_v7/daily_v7.joblib",
+    "sha256": "cc0b3211818136de92a2ed95227ca74659db0bdb50e83fcfec4c8de478ef5763",
+    "bytes": 502458,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output_v7/daily_v7.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output_v7/intraday_metrics.json",
+    "sha256": "c55edcbf4da1a1ea2d6b684358780aeab265c04c95e9bfe4f23435878e77361e",
+    "bytes": 12387,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output_v7/intraday_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output_v7/daily_metrics.json",
+    "sha256": "1e80de52ab454d0adb8299442afc24284345780045068a9e7ec126d3f042b92d",
+    "bytes": 20255,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output_v7/daily_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output_v7/intraday_v7.joblib",
+    "sha256": "0a4d801f7af65d8380b1f6a1b242e516e3e4da2e66b8b497e149426869bb6c70",
+    "bytes": 358315,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output_v7/intraday_v7.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output_v7/Axera-V7-Backtest.csv",
+    "sha256": "f812192e9ff68208f459600500b1608a03a09e5b89b1074d1024a36aa9c6d73e",
+    "bytes": 2551,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output_v7/Axera-V7-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/model_v4.py",
+    "sha256": "3f0259a8aaa7c2926f3fd5eb4a845fb651c69d4a898097c7ce2e7a128de08682",
+    "bytes": 14986,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/model_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/ledger_opening_v5.py",
+    "sha256": "a4c617bd5691b0bb139f7d2d58e79faeb7cf90489c63bc2443131eae2d92cca2",
+    "bytes": 3269,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/ledger_opening_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/orderbook_v6.py",
+    "sha256": "47a0ee4322f33e7b3c135dcdbd64ebe5c707614d940502489f2c386bbab9cda9",
+    "bytes": 3177,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/orderbook_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/ledger_v7.py",
+    "sha256": "be24ce3c43f91dc7d9d6ead7437ed7cd63224860f08a85f7947d20257b9e67fa",
+    "bytes": 1504,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/ledger_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/test_v7.py",
+    "sha256": "163908e403066b1dc1c042f9fd1e9a1e25474a43315ca820c86f6c925f95db6d",
+    "bytes": 3559,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/test_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/finalize_v8.py",
+    "sha256": "219f7a66110345e803c0ef443cd5bdf4731b6d23eca4323e70d9b6335f5abac6",
+    "bytes": 3257,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/finalize_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/intraday_v5_metrics.json",
+    "sha256": "378a0cdab947cc8a4dfd47148536bae6bbcec7ac5894f728794a184769598d56",
+    "bytes": 26773,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/intraday_v5_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/intraday_v5.joblib",
+    "sha256": "d9fd5959a595b50fb6caeeb9c49846d12e53f35f2f70f5418f3fa1cd6296e770",
+    "bytes": 5016,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/intraday_v5.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/v3_reference/metrics.json",
+    "sha256": "cf4aea9eca3d5d8f5576d18345cb66ccab0c10fdf9ae474990739c0558049079",
+    "bytes": 25646,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/v3_reference/metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/v3_reference/intraday_metrics.json",
+    "sha256": "0e5f1b2cc22d647cad5526ca4f0aa940c750b5df4b9e8c0c66c612a165b7abe6",
+    "bytes": 4598,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/v3_reference/intraday_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/v3_reference/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/v3_reference/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/v3_reference/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/v3_reference/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/v3_reference/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/v3_reference/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/daily_model.joblib",
+    "sha256": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "bytes": 541625,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/daily_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/v4_metrics.json",
+    "sha256": "05298527cd4c17ba104ffc1794fe82a71f7f099836a6cba9599f8e1241efd763",
+    "bytes": 30624,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/v4_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/v6_models.joblib",
+    "sha256": "f7e65dd3c50b6d80f962f2eaec9f31c3a7b999517da7d3e470d4a35ac1b2934a",
+    "bytes": 285361,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/v6_models.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/intraday_tp_experimental.joblib",
+    "sha256": "f0dcbc5708ff3e085b804631a42e57191e1e7a2d5076a99d2208af4d15882544",
+    "bytes": 2992,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/intraday_tp_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/v6_metrics.json",
+    "sha256": "1fbb95d8f6d41bf4171a8cc069845b32dadfa9d5659639b763676f5bede8c8b3",
+    "bytes": 26648,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/v6_metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/ara_v4.joblib",
+    "sha256": "83959d28327e42bda89292bf9b8526bf7709b0e3a9470ba7cc7215d476c29bec",
+    "bytes": 412603,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/ara_v4.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/v4_benchmark_model.joblib",
+    "sha256": "a496d194d92a517cc86f96be3e72b9a3d20f64ea73c2e84b262c589afdf28d4e",
+    "bytes": 411292,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/v4_benchmark_model.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output/intraday_ara_experimental.joblib",
+    "sha256": "52a301fb48f9d83baf17528eddac9df425cbaa816b836d5d452a13371fe02204",
+    "bytes": 2991,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output/intraday_ara_experimental.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/README.md",
+    "sha256": "aa10a5984634ab742d04a47efac3337c359b0199e3f054ec7c6562d1e74a80c9",
+    "bytes": 6049,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/README_V8.md",
+    "sha256": "a822d8aee36fc243d0b1a9bde83ce063ae583ab3e4b2c6178a9fd409e175f977",
+    "bytes": 8344,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/README_V8.md",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/score_v7.py",
+    "sha256": "747026581c167dbb3a21da8c51ddb6a9c793e22078516312a47e0e5862ce9e43",
+    "bytes": 3051,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/score_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/refresh.py",
+    "sha256": "47074eaa06fa3d38ae946b5da474afbf26f98aeb25a68b1c527415832f65d9d5",
+    "bytes": 2537,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/refresh.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/kronos_adapter.py",
+    "sha256": "f6d9c11500a034b58f95ab1f87d51a9f1c03c0430ef696feb4cbe96e49424100",
+    "bytes": 2512,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/kronos_adapter.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/fetch_v8.py",
+    "sha256": "f67fb75f738877a707af556a8ee39b13427f16d0f090e03479cc7c420b1bfb29",
+    "bytes": 3445,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/fetch_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/test_model.py",
+    "sha256": "205be0af12bad0abdc643bad615d056ea0b7043df9b52e617db1c3a5e21849af",
+    "bytes": 1439,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/test_model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/score_opening.py",
+    "sha256": "f0f69a79b1e7d5f14e3c68e4a2ff7cd68e1231d1fadf17d67361622e7eec4d6e",
+    "bytes": 5064,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/score_opening.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/test_v5.py",
+    "sha256": "8fe3f6408ab904b72a3aba217f9e1974ef9a8f548d0dc6f8846db2e9de9f04c6",
+    "bytes": 1969,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/test_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/model_v6.py",
+    "sha256": "275b94a269cdfa5fa636652b72575f7bfd1190935dc26f8f1fbbf93392eeff40",
+    "bytes": 9804,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/model_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/score_v5.py",
+    "sha256": "5f8a0747eb34be98bf2d9eb0e6d0fab1961a232148017972b1918b8dae586d5f",
+    "bytes": 6278,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/score_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/test_v4.py",
+    "sha256": "3624070ad77e4ae7550082c243d0443b0ef7c2cd5c5723cf0b1da2eab379f00c",
+    "bytes": 2099,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/test_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output_v8/metrics.json",
+    "sha256": "74a0ebbb9538c69af7844676188cd7cac31adf3a6a76a04bb88cb123b78c1f3b",
+    "bytes": 71731,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output_v8/metrics.json",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output_v8/cap_audit.json",
+    "sha256": "fec95df934668e12b49c7dfc7776ddb0e31ff8357f5c9f4d3f8d8970c32c03ef",
+    "bytes": 453,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output_v8/cap_audit.json",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output_v8/v8_models.joblib",
+    "sha256": "3ea5d533213f4ed01eb0db7e7ebff3882a7aa471d19425b3394f38b071d8f1da",
+    "bytes": 1324536,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output_v8/v8_models.joblib",
+    "kind": "binary"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/output_v8/Axera-V8-Backtest.csv",
+    "sha256": "c40353746f35a738b95253709b394863ebb12dec994889c135e940b355d81a9e",
+    "bytes": 2939,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/output_v8/Axera-V8-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/intraday_v5.py",
+    "sha256": "ebda27256c11fcff567c20ea05ed0a149cb67c796a016b7e36d02448a6cdc142",
+    "bytes": 10406,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/intraday_v5.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/prepare_v8.py",
+    "sha256": "437e79f25c91a2ebf80a255fa637d0f52d21db08e85cd127f5c8060127ea044d",
+    "bytes": 3988,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/prepare_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/finalize_v7.py",
+    "sha256": "d7762d49b5b6f7098123346d17810b7c5ffeae25b967cfb8cc1dcc829bb9a28b",
+    "bytes": 3939,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/finalize_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/test_v8.py",
+    "sha256": "b504606e64f426406e9521ea7971514c7ea1f8e8ed075f70f935d71ac210d28a",
+    "bytes": 4681,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/test_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/test_v6.py",
+    "sha256": "14e1e264e0f9c705f9e790f11751169165709015b7eca0644cc88a27dd0d8439",
+    "bytes": 2126,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/test_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/score_v6.py",
+    "sha256": "b71572556f202a90fde0122eeed9309ea3f7380f2486750a852e0944e4bc5e1d",
+    "bytes": 7040,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/score_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/model_v8.py",
+    "sha256": "a862edf44c2213248beb3fa5f70239956d9bb8d71899068d9678ac78b3820d5b",
+    "bytes": 15859,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/model_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/ledger_v4.py",
+    "sha256": "73c88164f65189b6fbe7d0bea4b4a42cf2c9edbf8ff01cf3fd1e5dd783ae76a3",
+    "bytes": 7226,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/ledger_v4.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/model_v7.py",
+    "sha256": "0d46a46ed6370f85939ac8a87f1c151efbb7be8ac2d684ec77d3a10224760e9d",
+    "bytes": 14399,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/model_v7.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/model.py",
+    "sha256": "db6e54e5495a1f3f307978aba1648066067a770c4dbff9460013f21c81e96169",
+    "bytes": 14367,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/ledger_v8.py",
+    "sha256": "3b865bc26b482a52f22cb8bb72386e2ae09b959e5be013431f976797070966cc",
+    "bytes": 1194,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/ledger_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/orderbook_v8.py",
+    "sha256": "193c98f65d022bc3bf9af48efc1c5b3acb25211915b9c35c26bc3e5ebd637bc8",
+    "bytes": 2419,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/orderbook_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/requirements.txt",
+    "sha256": "8f6caa613515ffd6a3afed81fce3ffad83d14334b35bdd7e696439310c092641",
+    "bytes": 61,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/audit_cap_v8.py",
+    "sha256": "247c105576efc31e53aa1c76c976b7343d6dd8d34d0d0d8475f6d255984fcd6e",
+    "bytes": 1663,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/audit_cap_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/score_v8.py",
+    "sha256": "c10d8bda71ae54a41b9c96eb08800b06636f4a0bc78dcd50679afb450a8dc46f",
+    "bytes": 1825,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/score_v8.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/ledger_opening_v6.py",
+    "sha256": "8c5359f718b1c2a738dc0d66b6b6709ff59cfe994ca184b8a9672983530ade39",
+    "bytes": 3287,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/ledger_opening_v6.py",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/README_V7.md",
+    "sha256": "dfc9307709e70c46fd6dfab4ac160c35d40779fe527e200a2f69b25136f3e99e",
+    "bytes": 7588,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/README_V7.md",
+    "kind": "text"
+  },
+  {
+    "version": "v8",
+    "path": "models/v8/REPORT.md",
+    "sha256": "e481be0d9164a73b7a75c78df757169aa721937a7ca55be02fd546b49faefb29",
+    "bytes": 1659,
+    "archive": "Axera-ARA-Predictor-v8.zip",
+    "archive_path": "axera_v8/REPORT.md",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/README.md",
+    "sha256": "1b4af1547e4e26dde508cde4e4a93ef7f60d36be55d81fb34de3ff3eec93e1ee",
+    "bytes": 4616,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/README.md",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/evaluate.py",
+    "sha256": "e086b67b414642c7994c44384869922a54e120341c61efa0278199aab104f5b5",
+    "bytes": 3595,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/evaluate.py",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/model.py",
+    "sha256": "db6e54e5495a1f3f307978aba1648066067a770c4dbff9460013f21c81e96169",
+    "bytes": 14367,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/model.py",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/prepare.py",
+    "sha256": "479b34698e94131d2113374bcebc0d5f4e36d9cf45fc6071cd265a87dd40e50b",
+    "bytes": 1602,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/prepare.py",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/rank.py",
+    "sha256": "b54a65950f621f2cc28fa63cb2057ea0abcdc059099e0b87ccf3d08c1d67977c",
+    "bytes": 2906,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/rank.py",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/requirements.txt",
+    "sha256": "a8e788b641f9662a687782121299047daa9df21d6a5a75289d17b95bd260aeaf",
+    "bytes": 108,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/requirements.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/results/Axera-V9-Backtest.csv",
+    "sha256": "d69ae67d880f9eaeea2652556d1181ac4498780f159f031dd13de0792bf1d578",
+    "bytes": 9019,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/results/Axera-V9-Backtest.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/results/fold1.txt",
+    "sha256": "82b36c45693235fcfd48151c4aaf7ac517b7a1ba7ed9e974407cc59c8bca9762",
+    "bytes": 114512,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/results/fold1.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/results/fold2.txt",
+    "sha256": "8d165602866bac81ec42ec52e720cccc892dd665a998a43bfecbec0339257f4c",
+    "bytes": 114496,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/results/fold2.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/results/fold3.txt",
+    "sha256": "5162b515bec2ce7fbad1bb1c9d9fcec22a93934c5fc727333bd78ea6e15ea509",
+    "bytes": 114585,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/results/fold3.txt",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/results/paired.csv",
+    "sha256": "fa89cbf52194b614a68aeae601d09471627b9fda15a75b6336507aaf9f4cb379",
+    "bytes": 402,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/results/paired.csv",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/score.py",
+    "sha256": "e21f35343638e40a199682ec7858c7edb00e6bb403dc358dd6f9451e200e6a32",
+    "bytes": 1234,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/score.py",
+    "kind": "text"
+  },
+  {
+    "version": "v9",
+    "path": "models/v9/test_v9.py",
+    "sha256": "720b287d0c6fad1d1f8845c7057fc8e6d6855355089698bfa4b954b252fbf309",
+    "bytes": 2052,
+    "archive": "Axera-ARA-Predictor-v9.zip",
+    "archive_path": "axera_v9/test_v9.py",
+    "kind": "text"
+  },
+  {
+    "version": "prospective",
+    "path": "validation/prospective/PROTOCOL.md",
+    "sha256": "ec8f1b83f356f1dd93555bfd0b2781776086fda6341e3543e42b3f9b26371eaf",
+    "bytes": 2502,
+    "archive": "Axera-Prospective-State.zip",
+    "archive_path": "prospective/PROTOCOL.md",
+    "kind": "text"
+  },
+  {
+    "version": "prospective",
+    "path": "validation/prospective/calendar.json",
+    "sha256": "f96de2f2449f5c885b0af7956d9ec499bd42fed3a5506d88d723a4128fe9cd0e",
+    "bytes": 1636,
+    "archive": "Axera-Prospective-State.zip",
+    "archive_path": "prospective/calendar.json",
+    "kind": "text"
+  },
+  {
+    "version": "prospective",
+    "path": "validation/prospective/config.json",
+    "sha256": "073363ef44ea005ec36a580ac9003ac04675eff44c790f6494d7ccfe2c17260e",
+    "bytes": 631,
+    "archive": "Axera-Prospective-State.zip",
+    "archive_path": "prospective/config.json",
+    "kind": "text"
+  },
+  {
+    "version": "prospective",
+    "path": "validation/prospective.py",
+    "sha256": "125ed0c488ea288be373f797112472892ec28b4505bc9de7ac9577e152ecf02d",
+    "bytes": 10471,
+    "archive": "Axera-Prospective-State.zip",
+    "archive_path": "prospective.py",
+    "kind": "text"
+  }
+]

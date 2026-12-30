@@ -1,0 +1,11 @@
+{
+  "rows": 42546,
+  "cap_changed": 4838,
+  "legacy_hits": 341,
+  "corrected_hits": 311,
+  "legacy_invalid": 0,
+  "corrected_invalid": 9,
+  "new_hits": 0,
+  "removed_hits": 30,
+  "note": "Two cap hypotheses; neither confirmed intraday cap feed. Different historical hit totals do NOT establish which hypothesis is right. V8 marks any high at/above lower disagreeing cap ambiguous; conservative entry limit uses lower estimate. Frozen V4 not modified."
+}

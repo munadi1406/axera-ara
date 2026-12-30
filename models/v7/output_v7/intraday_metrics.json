@@ -1,0 +1,484 @@
+{
+  "coverage": {
+    "rows": 48811,
+    "symbols": 313,
+    "days": 59
+  },
+  "dates": {
+    "train": [
+      "2026-09-29",
+      "2026-11-09"
+    ],
+    "cal": [
+      "2026-11-10",
+      "2026-11-23"
+    ],
+    "test": [
+      "2026-11-24",
+      "2026-12-21"
+    ]
+  },
+  "checkpoints": {
+    "610": {
+      "train_attempts": 1641,
+      "cal_attempts": 610,
+      "train_fills": 568,
+      "cal_fills": 233,
+      "cal_gate": {
+        "picks": 5,
+        "days": 5,
+        "filled": 0,
+        "no_fill": 5,
+        "unknown": 0,
+        "positive": 0,
+        "stops": 0,
+        "net_fill": null,
+        "net_pick": 0.0,
+        "stress_net_pick": -0.0057989286044148654
+      },
+      "gate_pass": false,
+      "test": {
+        "v5_p": {
+          "picks": 60,
+          "days": 20,
+          "filled": 24,
+          "no_fill": 34,
+          "unknown": 2,
+          "positive": 2,
+          "stops": 15,
+          "net_fill": -0.02469464720299122,
+          "net_pick": -0.010877858881196488,
+          "stress_net_pick": -0.003930731287977222
+        },
+        "momentum": {
+          "picks": 60,
+          "days": 20,
+          "filled": 25,
+          "no_fill": 33,
+          "unknown": 2,
+          "positive": 5,
+          "stops": 13,
+          "net_fill": -0.016966348752776313,
+          "net_pick": -0.008069311980323464,
+          "stress_net_pick": -0.005024147370834333
+        },
+        "ev": {
+          "picks": 60,
+          "days": 20,
+          "filled": 12,
+          "no_fill": 36,
+          "unknown": 12,
+          "positive": 0,
+          "stops": 4,
+          "net_fill": -0.024100167659673665,
+          "net_pick": -0.01082003353193473,
+          "stress_net_pick": -0.005519166219472412
+        },
+        "positive_p": {
+          "picks": 60,
+          "days": 20,
+          "filled": 14,
+          "no_fill": 44,
+          "unknown": 2,
+          "positive": 1,
+          "stops": 3,
+          "net_fill": -0.013851149703077997,
+          "net_pick": -0.0042319349307182,
+          "stress_net_pick": -0.004444024999439237
+        }
+      },
+      "test_positive_ev": {
+        "picks": 8,
+        "days": 7,
+        "filled": 1,
+        "no_fill": 5,
+        "unknown": 2,
+        "positive": 0,
+        "stops": 1,
+        "net_fill": -0.0408831197647971,
+        "net_pick": -0.012610389970599638,
+        "stress_net_pick": -0.0075
+      },
+      "ara_champion": {
+        "candidates": 5758,
+        "verified": 5746,
+        "actual_ara": 25,
+        "auc": 0.8552910330361825,
+        "ap": 0.040016603944073456,
+        "top": {
+          "1": {
+            "picks": 20,
+            "hits": 2,
+            "precision": 0.1,
+            "days_hit": 2,
+            "wilson95": [
+              0.027865893984153206,
+              0.30103820641179335
+            ]
+          },
+          "3": {
+            "picks": 60,
+            "hits": 5,
+            "precision": 0.08333333333333333,
+            "days_hit": 5,
+            "wilson95": [
+              0.03611992405048589,
+              0.18069168468112481
+            ]
+          },
+          "5": {
+            "picks": 100,
+            "hits": 6,
+            "precision": 0.06,
+            "days_hit": 6,
+            "wilson95": [
+              0.02778574526665662,
+              0.12476968531222507
+            ]
+          },
+          "10": {
+            "picks": 200,
+            "hits": 7,
+            "precision": 0.035,
+            "days_hit": 7,
+            "wilson95": [
+              0.017055324637357105,
+              0.07047146086668134
+            ]
+          }
+        }
+      },
+      "classification": {
+        "fill_label": {
+          "n": 1173,
+          "base": 0.3648763853367434,
+          "ap": 0.4966958782438253,
+          "auc": 0.6477027535595559,
+          "brier": 0.21764048789807872
+        },
+        "positive": {
+          "n": 1173,
+          "base": 0.021312872975277068,
+          "ap": 0.02363693584568196,
+          "auc": 0.5405226480836237,
+          "brier": 0.021450914645254664
+        },
+        "bad_fill": {
+          "n": 1173,
+          "base": 0.3435635123614663,
+          "ap": 0.4760016113680645,
+          "auc": 0.6477796397151236,
+          "brier": 0.2130600692355635
+        }
+      }
+    },
+    "620": {
+      "train_attempts": 1472,
+      "cal_attempts": 507,
+      "train_fills": 539,
+      "cal_fills": 194,
+      "cal_gate": {
+        "picks": 6,
+        "days": 5,
+        "filled": 1,
+        "no_fill": 5,
+        "unknown": 0,
+        "positive": 0,
+        "stops": 0,
+        "net_fill": -0.003994008986520137,
+        "net_pick": -0.0006656681644200227,
+        "stress_net_pick": -0.005
+      },
+      "gate_pass": false,
+      "test": {
+        "v5_p": {
+          "picks": 60,
+          "days": 20,
+          "filled": 24,
+          "no_fill": 36,
+          "unknown": 0,
+          "positive": 3,
+          "stops": 12,
+          "net_fill": -0.02125968018776486,
+          "net_pick": -0.008503872075105945,
+          "stress_net_pick": -0.004514954528120211
+        },
+        "momentum": {
+          "picks": 60,
+          "days": 20,
+          "filled": 30,
+          "no_fill": 29,
+          "unknown": 1,
+          "positive": 2,
+          "stops": 12,
+          "net_fill": -0.02009771682926441,
+          "net_pick": -0.010548858414632203,
+          "stress_net_pick": -0.006630293277872961
+        },
+        "ev": {
+          "picks": 60,
+          "days": 20,
+          "filled": 9,
+          "no_fill": 42,
+          "unknown": 9,
+          "positive": 1,
+          "stops": 0,
+          "net_fill": -0.01311568611119059,
+          "net_pick": -0.006467352916678588,
+          "stress_net_pick": -0.004547505111096132
+        },
+        "positive_p": {
+          "picks": 60,
+          "days": 20,
+          "filled": 26,
+          "no_fill": 32,
+          "unknown": 2,
+          "positive": 6,
+          "stops": 5,
+          "net_fill": -0.01004250846208177,
+          "net_pick": -0.005351753666902101,
+          "stress_net_pick": -0.0028168117409812852
+        }
+      },
+      "test_positive_ev": {
+        "picks": 9,
+        "days": 8,
+        "filled": 2,
+        "no_fill": 6,
+        "unknown": 1,
+        "positive": 0,
+        "stops": 0,
+        "net_fill": -0.0173596288337219,
+        "net_pick": -0.007191028629715978,
+        "stress_net_pick": 0.0
+      },
+      "ara_champion": {
+        "candidates": 5422,
+        "verified": 5414,
+        "actual_ara": 24,
+        "auc": 0.865074211502783,
+        "ap": 0.1220704396432973,
+        "top": {
+          "1": {
+            "picks": 20,
+            "hits": 4,
+            "precision": 0.2,
+            "days_hit": 4,
+            "wilson95": [
+              0.0806563532712,
+              0.41602172202575993
+            ]
+          },
+          "3": {
+            "picks": 60,
+            "hits": 6,
+            "precision": 0.1,
+            "days_hit": 6,
+            "wilson95": [
+              0.04664219945723587,
+              0.20149694492511044
+            ]
+          },
+          "5": {
+            "picks": 100,
+            "hits": 6,
+            "precision": 0.06,
+            "days_hit": 6,
+            "wilson95": [
+              0.02778574526665662,
+              0.12476968531222507
+            ]
+          },
+          "10": {
+            "picks": 200,
+            "hits": 8,
+            "precision": 0.04,
+            "days_hit": 8,
+            "wilson95": [
+              0.02040538715065641,
+              0.07693293829419882
+            ]
+          }
+        }
+      },
+      "classification": {
+        "fill_label": {
+          "n": 849,
+          "base": 0.3674911660777385,
+          "ap": 0.5165804117199162,
+          "auc": 0.6516974645466266,
+          "brier": 0.21751778366186278
+        },
+        "positive": {
+          "n": 849,
+          "base": 0.02944640753828033,
+          "ap": 0.08200497929206363,
+          "auc": 0.6648058252427185,
+          "brier": 0.02834611571485316
+        },
+        "bad_fill": {
+          "n": 849,
+          "base": 0.3380447585394582,
+          "ap": 0.48923356788094596,
+          "auc": 0.6339820452093692,
+          "brier": 0.2128639597634893
+        }
+      }
+    },
+    "635": {
+      "train_attempts": 1300,
+      "cal_attempts": 496,
+      "train_fills": 533,
+      "cal_fills": 202,
+      "cal_gate": {
+        "picks": 11,
+        "days": 6,
+        "filled": 5,
+        "no_fill": 6,
+        "unknown": 0,
+        "positive": 0,
+        "stops": 2,
+        "net_fill": -0.018170023974720718,
+        "net_pick": -0.008259101806691234,
+        "stress_net_pick": -0.003818188389369123
+      },
+      "gate_pass": false,
+      "test": {
+        "v5_p": {
+          "picks": 60,
+          "days": 20,
+          "filled": 23,
+          "no_fill": 33,
+          "unknown": 4,
+          "positive": 5,
+          "stops": 11,
+          "net_fill": -0.01653169774759383,
+          "net_pick": -0.008337150803244299,
+          "stress_net_pick": -0.002572487012989002
+        },
+        "momentum": {
+          "picks": 60,
+          "days": 20,
+          "filled": 28,
+          "no_fill": 30,
+          "unknown": 2,
+          "positive": 6,
+          "stops": 10,
+          "net_fill": -0.015271026547328037,
+          "net_pick": -0.00812647905541975,
+          "stress_net_pick": -0.0019069024548269869
+        },
+        "ev": {
+          "picks": 60,
+          "days": 20,
+          "filled": 13,
+          "no_fill": 38,
+          "unknown": 9,
+          "positive": 2,
+          "stops": 2,
+          "net_fill": -0.01089410035796937,
+          "net_pick": -0.006860388410893364,
+          "stress_net_pick": -0.003014722865990508
+        },
+        "positive_p": {
+          "picks": 60,
+          "days": 20,
+          "filled": 27,
+          "no_fill": 31,
+          "unknown": 2,
+          "positive": 6,
+          "stops": 4,
+          "net_fill": -0.00886654025541936,
+          "net_pick": -0.0049899431149387115,
+          "stress_net_pick": -0.0016322262832595817
+        }
+      },
+      "test_positive_ev": {
+        "picks": 9,
+        "days": 7,
+        "filled": 3,
+        "no_fill": 4,
+        "unknown": 2,
+        "positive": 0,
+        "stops": 0,
+        "net_fill": -0.015332156997922,
+        "net_pick": -0.011777385665974,
+        "stress_net_pick": -0.007024258228097923
+      },
+      "ara_champion": {
+        "candidates": 4997,
+        "verified": 4992,
+        "actual_ara": 20,
+        "auc": 0.8554102976669349,
+        "ap": 0.17384357106094425,
+        "top": {
+          "1": {
+            "picks": 20,
+            "hits": 5,
+            "precision": 0.25,
+            "days_hit": 5,
+            "wilson95": [
+              0.11186005278940309,
+              0.4687050099580636
+            ]
+          },
+          "3": {
+            "picks": 60,
+            "hits": 7,
+            "precision": 0.11666666666666667,
+            "days_hit": 7,
+            "wilson95": [
+              0.05767647403450049,
+              0.2217902059985814
+            ]
+          },
+          "5": {
+            "picks": 100,
+            "hits": 8,
+            "precision": 0.08,
+            "days_hit": 8,
+            "wilson95": [
+              0.04109296948581091,
+              0.14998266879403072
+            ]
+          },
+          "10": {
+            "picks": 200,
+            "hits": 8,
+            "precision": 0.04,
+            "days_hit": 8,
+            "wilson95": [
+              0.02040538715065641,
+              0.07693293829419882
+            ]
+          }
+        }
+      },
+      "classification": {
+        "fill_label": {
+          "n": 811,
+          "base": 0.3723797780517879,
+          "ap": 0.4911526036683365,
+          "auc": 0.6434640055165953,
+          "brier": 0.2217815838077892
+        },
+        "positive": {
+          "n": 811,
+          "base": 0.035758323057953144,
+          "ap": 0.09311672586431011,
+          "auc": 0.6687979539641944,
+          "brier": 0.034163198773286836
+        },
+        "bad_fill": {
+          "n": 811,
+          "base": 0.3366214549938348,
+          "ap": 0.43072971803973137,
+          "auc": 0.6280995955717146,
+          "brier": 0.21515576041461004
+        }
+      }
+    }
+  },
+  "execution_enabled": false,
+  "postprocess": "Unverified exchange/price alignments counted as unknown on selected candidates; -3% sensitivity penalty, not verified pnl."
+}

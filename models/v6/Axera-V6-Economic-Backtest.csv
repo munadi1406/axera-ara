@@ -1,0 +1,7 @@
+checkpoint_wita,ranking,picks,fills_simulated,no_fill,unverified,positive_fills,mean_net_per_fill_pct,net_per_pick_missing_penalty_pct,stress_net_per_pick_pct,cal_gate_pass,ara_champion
+10:10,v5_p,60,38,20,2,7,-1.6994,-1.1763,-2.0674,False,v5_p
+10:10,v6_ev,60,21,34,5,9,-0.4137,-0.3948,-0.7837,False,v5_p
+10:20,v5_p,60,30,30,0,7,-1.5500,-0.7750,-1.5206,False,v5_p
+10:20,v6_ev,60,13,44,3,3,-0.7628,-0.3153,-0.5735,False,v5_p
+10:35,v5_p,60,32,26,2,5,-1.9139,-1.1207,-1.9628,False,v5_p
+10:35,v6_ev,60,20,38,2,1,-1.5484,-0.6161,-0.9303,False,v5_p

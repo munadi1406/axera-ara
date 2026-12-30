@@ -1,0 +1,16 @@
+from daily import *
+def report():
+    d=pd.read_csv(R/'predictions.csv')
+    o=pd.read_csv(I/'daily.csv.gz')[['date','ticker','open']].rename(columns={'date':'target_date','open':'opening'})
+    x=d[d.selected & d.target_date.le('2026-12-21')].merge(o,on=['target_date','ticker'],how='left',validate='1:1')
+    x=x.merge(pd.read_csv(R/'sequence.csv')[['target_date','ticker','first']],how='left',on=['target_date','ticker'])
+    valid=x.valid & x.opening.gt(0) & x.opening.between(x.y_low,x.y_high)
+    x['already_up']=valid & (x.opening*100>=105*x.close)
+    x['already_down']=valid & (x.opening*100<=97*x.close)
+    x['high5_from_open']=valid & (x.y_high*100>=105*x.opening)
+    x['low3_from_open']=valid & (x.y_low*100<=97*x.opening)
+    x['order']=np.select([x['first'].isna(),x.already_up,x.already_down],['not_both','open_up','open_down'],default='unknown')
+    print(valid.sum(),x.order.value_counts(),x[['already_up','already_down','high5_from_open','low3_from_open']].sum())
+    print('both from open',(x.high5_from_open & x.low3_from_open).sum())
+    x.to_csv(R/'opening.csv',index=False)
+if __name__=='__main__':report()

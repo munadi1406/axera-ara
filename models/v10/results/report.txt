@@ -1,0 +1,34 @@
+sample         model  days  hits1  hits3  hits5  hits10  unknown3  thin3
+  main            V3    60     16     43     54      83        13     93
+  main            V4    60     13     42     54      86        13     95
+  main            V9    60     18     44     55      75        17     79
+  main         equal    60     17     43     58      81        16     89
+  main  equal_locked    60     17     43     58      86        16     89
+  main adaptive_free    60     17     44     57      81        16     89
+  main           V10    60     17     44     57      86        16     89
+ extra            V3     3      1      1      2       3         0      7
+ extra            V4     3      1      1      2       2         0      6
+ extra            V9     3      1      2      2       2         0      6
+ extra         equal     3      1      1      2       2         0      7
+ extra  equal_locked     3      1      1      2       2         0      7
+ extra adaptive_free     3      1      1      2       2         0      7
+ extra           V10     3      1      1      2       2         0      7
+  warm            V3    40      7     18     23      36         1     51
+  warm            V4    40      6     19     24      40         1     55
+  warm            V9    40      9     17     25      34         2     33
+  warm         equal    40      7     20     27      37         1     45
+  warm  equal_locked    40      7     20     27      40         1     45
+  warm adaptive_free    40      7     20     27      37         1     45
+  warm           V10    40      7     20     27      40         1     45
+        model         base  k  delta  low95  high95  wins  losses
+          V10           V3  3      1   -4.0     6.0     4       3
+          V10           V4  3      2   -6.0    10.0     6       4
+          V10           V9  3      0   -6.0     7.0     2       3
+          V10        equal  3      1    0.0     3.0     1       0
+          V10 equal_locked  3      1    0.0     3.0     1       0
+adaptive_free           V3  3      1   -4.0     6.0     4       3
+adaptive_free           V4  3      2   -6.0    10.0     6       4
+adaptive_free           V9  3      0   -6.0     7.0     2       3
+adaptive_free        equal  3      1    0.0     3.0     1       0
+adaptive_free equal_locked  3      1    0.0     3.0     1       0
+Brier 0.09518351980587689 0.0964184190017844

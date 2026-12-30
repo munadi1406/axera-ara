@@ -1,0 +1,189 @@
+{
+  "dates_loaded": 300,
+  "first_date": "2025-09-26",
+  "last_date": "2026-12-21",
+  "train_n": 81892,
+  "train_positives": 740,
+  "train_target_end": "2026-07-30",
+  "cal_n": 17411,
+  "cal_positives": 87,
+  "cal_target_end": "2026-09-28",
+  "test_n": 22360,
+  "test_positives": 120,
+  "test_target_start": "2026-09-29",
+  "test_target_end": "2026-12-21",
+  "test_base_rate": 0.005366726296958855,
+  "average_precision": 0.0515939040143849,
+  "roc_auc": 0.8303432254196642,
+  "brier": 0.005231074948670682,
+  "brier_naive": 0.005338061360887976,
+  "top": {
+    "1": {
+      "precision": 0.13333333333333333,
+      "hits": 8,
+      "picks": 60,
+      "days_with_hit": 8,
+      "days": 60
+    },
+    "3": {
+      "precision": 0.08333333333333333,
+      "hits": 15,
+      "picks": 180,
+      "days_with_hit": 11,
+      "days": 60
+    },
+    "5": {
+      "precision": 0.07,
+      "hits": 21,
+      "picks": 300,
+      "days_with_hit": 16,
+      "days": 60
+    },
+    "10": {
+      "precision": 0.058333333333333334,
+      "hits": 35,
+      "picks": 600,
+      "days_with_hit": 23,
+      "days": 60
+    },
+    "20": {
+      "precision": 0.0375,
+      "hits": 45,
+      "picks": 1200,
+      "days_with_hit": 28,
+      "days": 60
+    }
+  },
+  "baseline_top": {
+    "1": {
+      "precision": 0.11666666666666667,
+      "hits": 7,
+      "picks": 60,
+      "days_with_hit": 7,
+      "days": 60
+    },
+    "3": {
+      "precision": 0.06666666666666667,
+      "hits": 12,
+      "picks": 180,
+      "days_with_hit": 11,
+      "days": 60
+    },
+    "5": {
+      "precision": 0.05333333333333334,
+      "hits": 16,
+      "picks": 300,
+      "days_with_hit": 13,
+      "days": 60
+    },
+    "10": {
+      "precision": 0.03666666666666667,
+      "hits": 22,
+      "picks": 600,
+      "days_with_hit": 17,
+      "days": 60
+    },
+    "20": {
+      "precision": 0.023333333333333334,
+      "hits": 28,
+      "picks": 1200,
+      "days_with_hit": 19,
+      "days": 60
+    }
+  },
+  "features": [
+    "ret1",
+    "day_high_ret",
+    "range_pct",
+    "clv",
+    "gap",
+    "ara_hit",
+    "ara_close",
+    "log_price",
+    "log_value",
+    "log_freq",
+    "foreign_net_ratio",
+    "limit_return_next",
+    "board_main",
+    "board_new_econ",
+    "mom2",
+    "mom3",
+    "mom5",
+    "mom10",
+    "mom20",
+    "ma20_dist",
+    "high20_dist",
+    "log_med_value20",
+    "lag1_ret",
+    "lag2_ret",
+    "market_ara_count",
+    "market_median_return",
+    "market_breadth",
+    "market_value",
+    "volume_rel5",
+    "value_rel5",
+    "frequency_rel5",
+    "volatility5",
+    "range_mean5",
+    "ara_count5",
+    "green_count5",
+    "volume_rel20",
+    "value_rel20",
+    "frequency_rel20",
+    "volatility20",
+    "range_mean20",
+    "ara_count20",
+    "green_count20"
+  ],
+  "calibration_bins": [
+    {
+      "lo": 0,
+      "hi": 0.01,
+      "n": 19233,
+      "predicted": 0.0030950474823256274,
+      "observed": 0.002963656215878958
+    },
+    {
+      "lo": 0.01,
+      "hi": 0.025,
+      "n": 2266,
+      "predicted": 0.015016656151805835,
+      "observed": 0.011032656663724626
+    },
+    {
+      "lo": 0.025,
+      "hi": 0.05,
+      "n": 598,
+      "predicted": 0.03361478293036927,
+      "observed": 0.02508361204013378
+    },
+    {
+      "lo": 0.05,
+      "hi": 0.1,
+      "n": 186,
+      "predicted": 0.06701859650965157,
+      "observed": 0.08064516129032258
+    },
+    {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 63,
+      "predicted": 0.13900579453946338,
+      "observed": 0.09523809523809523
+    },
+    {
+      "lo": 0.2,
+      "hi": 0.4,
+      "n": 13,
+      "predicted": 0.2651271768497331,
+      "observed": 0.07692307692307693
+    },
+    {
+      "lo": 0.4,
+      "hi": 1.01,
+      "n": 1,
+      "predicted": 0.5388378362520646,
+      "observed": 1.0
+    }
+  ]
+}

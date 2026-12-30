@@ -1,0 +1,16 @@
+metric,status
+sample,PASS
+coverage,FAIL
+per_ticker,FAIL
+open_pairs,PASS
+open,PASS
+high,PASS
+low,PASS
+close,PASS
+over_2_ticks,FAIL
+price_consistency,FAIL
+copy_gap,PASS
+false_copy,PASS
+third_source,UNVERIFIED
+corporate_actions_verified,UNVERIFIED
+historical_boards_verified,UNVERIFIED

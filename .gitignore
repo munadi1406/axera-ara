@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+.ipynb_checkpoints/
+**/data/
+**/data_*/
+**/raw/
+**/bars/
+**/cache/
+**/idx_300/
+**/ledger/
+**/ledger_v4/
+**/paper_state/

@@ -1,0 +1,37 @@
+{
+  "1": {
+    "net_extra_hits": -3,
+    "interval_95_block_bootstrap": [
+      -11,
+      4
+    ]
+  },
+  "3": {
+    "net_extra_hits": 2,
+    "interval_95_block_bootstrap": [
+      -3,
+      7
+    ]
+  },
+  "5": {
+    "net_extra_hits": 2,
+    "interval_95_block_bootstrap": [
+      -4,
+      8
+    ]
+  },
+  "10": {
+    "net_extra_hits": -3,
+    "interval_95_block_bootstrap": [
+      -9,
+      4
+    ]
+  },
+  "20": {
+    "net_extra_hits": 4,
+    "interval_95_block_bootstrap": [
+      -2,
+      9
+    ]
+  }
+}

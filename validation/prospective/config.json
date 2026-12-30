@@ -1,0 +1,14 @@
+{
+  "cohort": "AXERA-PROSPECTIVE-2026-12-29",
+  "start": "2026-12-29",
+  "target_verified_sessions": 30,
+  "models": {
+    "output/v3_reference/daily_model.joblib": "dd11b0b071e018774d1847bc4b062e3fcd7a4939adca231d6273807d02010ff1",
+    "output/ara_v4.joblib": "83959d28327e42bda89292bf9b8526bf7709b0e3a9470ba7cc7215d476c29bec",
+    "output/intraday_v5.joblib": "d9fd5959a595b50fb6caeeb9c49846d12e53f35f2f70f5418f3fa1cd6296e770",
+    "output/v6_models.joblib": "f7e65dd3c50b6d80f962f2eaec9f31c3a7b999517da7d3e470d4a35ac1b2934a"
+  },
+  "minimum_verified_coverage": 0.95,
+  "minimum_verified_top10": 8,
+  "execution_enabled": false
+}

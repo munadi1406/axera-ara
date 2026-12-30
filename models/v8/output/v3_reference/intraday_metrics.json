@@ -1,0 +1,229 @@
+{
+  "symbols": 313,
+  "sessions": 59,
+  "train_dates": [
+    "2026-09-29",
+    "2026-11-09"
+  ],
+  "cal_dates": [
+    "2026-11-10",
+    "2026-11-23"
+  ],
+  "test_dates": [
+    "2026-11-24",
+    "2026-12-21"
+  ],
+  "signal_candidates": 16353,
+  "test_all": {
+    "selected": 5424,
+    "verified_fills": 2095,
+    "no_fill": 1946,
+    "unverified": 1383,
+    "tp": 144,
+    "net_positive": 183,
+    "mean_net": -0.017758200404612016,
+    "days": 20
+  },
+  "top3": {
+    "selected": 60,
+    "verified_fills": 25,
+    "no_fill": 19,
+    "unverified": 16,
+    "tp": 5,
+    "net_positive": 5,
+    "mean_net": -0.016637787395991803,
+    "days": 20
+  },
+  "momentum_top3": {
+    "selected": 60,
+    "verified_fills": 34,
+    "no_fill": 21,
+    "unverified": 5,
+    "tp": 4,
+    "net_positive": 4,
+    "mean_net": -0.021438850356828982,
+    "days": 20
+  },
+  "calibration_threshold_trials": [
+    [
+      0,
+      {
+        "selected": 30,
+        "verified_fills": 13,
+        "no_fill": 9,
+        "unverified": 8,
+        "tp": 0,
+        "net_positive": 0,
+        "mean_net": -0.023459250390706347,
+        "days": 10
+      }
+    ],
+    [
+      0.05,
+      {
+        "selected": 30,
+        "verified_fills": 13,
+        "no_fill": 9,
+        "unverified": 8,
+        "tp": 0,
+        "net_positive": 0,
+        "mean_net": -0.023459250390706347,
+        "days": 10
+      }
+    ],
+    [
+      0.1,
+      {
+        "selected": 30,
+        "verified_fills": 13,
+        "no_fill": 9,
+        "unverified": 8,
+        "tp": 0,
+        "net_positive": 0,
+        "mean_net": -0.023459250390706347,
+        "days": 10
+      }
+    ],
+    [
+      0.15,
+      {
+        "selected": 30,
+        "verified_fills": 13,
+        "no_fill": 9,
+        "unverified": 8,
+        "tp": 0,
+        "net_positive": 0,
+        "mean_net": -0.023459250390706347,
+        "days": 10
+      }
+    ],
+    [
+      0.2,
+      {
+        "selected": 30,
+        "verified_fills": 13,
+        "no_fill": 9,
+        "unverified": 8,
+        "tp": 0,
+        "net_positive": 0,
+        "mean_net": -0.023459250390706347,
+        "days": 10
+      }
+    ],
+    [
+      0.25,
+      {
+        "selected": 21,
+        "verified_fills": 12,
+        "no_fill": 7,
+        "unverified": 2,
+        "tp": 0,
+        "net_positive": 0,
+        "mean_net": -0.023703752193733645,
+        "days": 9
+      }
+    ],
+    [
+      0.3,
+      {
+        "selected": 14,
+        "verified_fills": 7,
+        "no_fill": 7,
+        "unverified": 0,
+        "tp": 0,
+        "net_positive": 0,
+        "mean_net": -0.025132819747884616,
+        "days": 7
+      }
+    ],
+    [
+      0.4,
+      {
+        "selected": 8,
+        "verified_fills": 4,
+        "no_fill": 4,
+        "unverified": 0,
+        "tp": 0,
+        "net_positive": 0,
+        "mean_net": -0.025316019078164637,
+        "days": 5
+      }
+    ],
+    [
+      0.5,
+      {
+        "selected": 2,
+        "verified_fills": 2,
+        "no_fill": 0,
+        "unverified": 0,
+        "tp": 0,
+        "net_positive": 0,
+        "mean_net": -0.0265741289571359,
+        "days": 2
+      }
+    ]
+  ],
+  "selected_threshold": null,
+  "gated_test": {
+    "selected": 0,
+    "status": "ABSTAIN_NO_POSITIVE_CALIBRATION"
+  },
+  "auc_tp_fills": 0.5493728287487898,
+  "ara_after_open": {
+    "n_candidates": 5424,
+    "n_valid": 5416,
+    "hits": 24,
+    "base_rate": 0.004431314623338257,
+    "auc": 0.7062391815034619,
+    "ap": 0.1410085606616083,
+    "brier": 0.004201657054560375,
+    "top": {
+      "1": {
+        "picks": 20,
+        "verified": 20,
+        "hits": 3,
+        "precision_conservative": 0.15,
+        "recall_valid": 0.125,
+        "days_with_hit": 3,
+        "days": 20
+      },
+      "3": {
+        "picks": 60,
+        "verified": 60,
+        "hits": 6,
+        "precision_conservative": 0.1,
+        "recall_valid": 0.25,
+        "days_with_hit": 6,
+        "days": 20
+      },
+      "5": {
+        "picks": 100,
+        "verified": 100,
+        "hits": 7,
+        "precision_conservative": 0.07,
+        "recall_valid": 0.2916666666666667,
+        "days_with_hit": 7,
+        "days": 20
+      },
+      "10": {
+        "picks": 200,
+        "verified": 200,
+        "hits": 8,
+        "precision_conservative": 0.04,
+        "recall_valid": 0.3333333333333333,
+        "days_with_hit": 8,
+        "days": 20
+      },
+      "20": {
+        "picks": 400,
+        "verified": 400,
+        "hits": 10,
+        "precision_conservative": 0.025,
+        "recall_valid": 0.4166666666666667,
+        "days_with_hit": 9,
+        "days": 20
+      }
+    }
+  },
+  "status": "RESEARCH_ONLY"
+}

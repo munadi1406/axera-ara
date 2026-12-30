@@ -1,0 +1,947 @@
+{
+  "coverage": {
+    "symbols": 313,
+    "sessions": 59,
+    "stock_checkpoint_rows": 48811
+  },
+  "dates": {
+    "train": [
+      "2026-09-29",
+      "2026-11-09"
+    ],
+    "cal": [
+      "2026-11-10",
+      "2026-11-23"
+    ],
+    "test": [
+      "2026-11-24",
+      "2026-12-21"
+    ]
+  },
+  "checkpoint": {
+    "610": {
+      "train_hits": 54,
+      "cal_hits": 23,
+      "rank_pairs": 3817,
+      "ara_cal_objective": {
+        "v5_p": 0.15666449632054805,
+        "rank_p": 0.13805287357855503
+      },
+      "ara_selected": "v5_p",
+      "ara_test": {
+        "prior_p": {
+          "candidates": 5758,
+          "verified": 5746,
+          "actual_ara": 25,
+          "auc": 0.8252333508127949,
+          "ap": 0.02005847701953054,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 1,
+              "precision": 0.05,
+              "days_hit": 1,
+              "wilson95": [
+                0.008881219432873136,
+                0.23613589351256675
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 2,
+              "precision": 0.03333333333333333,
+              "days_hit": 2,
+              "wilson95": [
+                0.009189126490150246,
+                0.11363987528925378
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 2,
+              "precision": 0.02,
+              "days_hit": 2,
+              "wilson95": [
+                0.005501852234968185,
+                0.07001316294199365
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 5,
+              "precision": 0.025,
+              "days_hit": 5,
+              "wilson95": [
+                0.010724561470787711,
+                0.05717914415161715
+              ]
+            }
+          }
+        },
+        "v5_p": {
+          "candidates": 5758,
+          "verified": 5746,
+          "actual_ara": 25,
+          "auc": 0.8552910330361825,
+          "ap": 0.040016603944073456,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 2,
+              "precision": 0.1,
+              "days_hit": 2,
+              "wilson95": [
+                0.027865893984153206,
+                0.30103820641179335
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 5,
+              "precision": 0.08333333333333333,
+              "days_hit": 5,
+              "wilson95": [
+                0.03611992405048589,
+                0.18069168468112481
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 6,
+              "precision": 0.06,
+              "days_hit": 6,
+              "wilson95": [
+                0.02778574526665662,
+                0.12476968531222507
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 7,
+              "precision": 0.035,
+              "days_hit": 7,
+              "wilson95": [
+                0.017055324637357105,
+                0.07047146086668134
+              ]
+            }
+          }
+        },
+        "rank_p": {
+          "candidates": 5758,
+          "verified": 5746,
+          "actual_ara": 25,
+          "auc": 0.819493095612655,
+          "ap": 0.036969210798834425,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 2,
+              "precision": 0.1,
+              "days_hit": 2,
+              "wilson95": [
+                0.027865893984153206,
+                0.30103820641179335
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 4,
+              "precision": 0.06666666666666667,
+              "days_hit": 4,
+              "wilson95": [
+                0.02622827414319792,
+                0.15925579893767722
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 6,
+              "precision": 0.06,
+              "days_hit": 6,
+              "wilson95": [
+                0.02778574526665662,
+                0.12476968531222507
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 8,
+              "precision": 0.04,
+              "days_hit": 8,
+              "wilson95": [
+                0.02040538715065641,
+                0.07693293829419882
+              ]
+            }
+          }
+        },
+        "v6_ara_p": {
+          "candidates": 5758,
+          "verified": 5746,
+          "actual_ara": 25,
+          "auc": 0.8552910330361825,
+          "ap": 0.040016603944073456,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 2,
+              "precision": 0.1,
+              "days_hit": 2,
+              "wilson95": [
+                0.027865893984153206,
+                0.30103820641179335
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 5,
+              "precision": 0.08333333333333333,
+              "days_hit": 5,
+              "wilson95": [
+                0.03611992405048589,
+                0.18069168468112481
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 6,
+              "precision": 0.06,
+              "days_hit": 6,
+              "wilson95": [
+                0.02778574526665662,
+                0.12476968531222507
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 7,
+              "precision": 0.035,
+              "days_hit": 7,
+              "wilson95": [
+                0.017055324637357105,
+                0.07047146086668134
+              ]
+            }
+          }
+        }
+      },
+      "ara_delta_top3": {
+        "extra_hits": -1,
+        "bootstrap95": [
+          -3.0,
+          0.0
+        ]
+      },
+      "econ_cal": {
+        "ev_ridge": {
+          "picks": 30,
+          "days": 10,
+          "fills": 10,
+          "no_fill": 16,
+          "unverified": 4,
+          "positive_fills": 0,
+          "mean_net_per_fill": -0.012314149430776267,
+          "net_per_known_attempt": -0.004736211319529333,
+          "net_per_pick_with_missing_penalty": -0.008104716476925422,
+          "stress_net_per_pick_with_missing_penalty": -0.010993393002539409
+        },
+        "ev_tree": {
+          "picks": 30,
+          "days": 10,
+          "fills": 9,
+          "no_fill": 18,
+          "unverified": 3,
+          "positive_fills": 3,
+          "mean_net_per_fill": -0.0088024295157438,
+          "net_per_known_attempt": -0.0029341431719146,
+          "net_per_pick_with_missing_penalty": -0.00564072885472314,
+          "stress_net_per_pick_with_missing_penalty": -0.00856173563224194
+        }
+      },
+      "econ_selected": "ev_tree",
+      "econ_cal_positive_gate": {
+        "picks": 12,
+        "days": 7,
+        "fills": 5,
+        "no_fill": 7,
+        "unverified": 0,
+        "positive_fills": 0,
+        "mean_net_per_fill": -0.017614133722556647,
+        "net_per_known_attempt": -0.007339222384398603,
+        "net_per_pick_with_missing_penalty": -0.007339222384398603,
+        "stress_net_per_pick_with_missing_penalty": -0.011643560055088783
+      },
+      "gate_pass_cal": false,
+      "econ_test": {
+        "v5_p": {
+          "picks": 60,
+          "days": 20,
+          "fills": 38,
+          "no_fill": 20,
+          "unverified": 2,
+          "positive_fills": 7,
+          "mean_net_per_fill": -0.016994480847279312,
+          "net_per_known_attempt": -0.011134315037872653,
+          "net_per_pick_with_missing_penalty": -0.0117631712032769,
+          "stress_net_per_pick_with_missing_penalty": -0.02067442214260305
+        },
+        "v6_ara_p": {
+          "picks": 60,
+          "days": 20,
+          "fills": 38,
+          "no_fill": 20,
+          "unverified": 2,
+          "positive_fills": 7,
+          "mean_net_per_fill": -0.016994480847279312,
+          "net_per_known_attempt": -0.011134315037872653,
+          "net_per_pick_with_missing_penalty": -0.0117631712032769,
+          "stress_net_per_pick_with_missing_penalty": -0.02067442214260305
+        },
+        "v6_ev": {
+          "picks": 60,
+          "days": 20,
+          "fills": 21,
+          "no_fill": 34,
+          "unverified": 5,
+          "positive_fills": 9,
+          "mean_net_per_fill": -0.004137279576461325,
+          "net_per_known_attempt": -0.0015796885655579604,
+          "net_per_pick_with_missing_penalty": -0.003948047851761464,
+          "stress_net_per_pick_with_missing_penalty": -0.007836595084117578
+        }
+      },
+      "econ_test_gate": {
+        "picks": 0,
+        "status": "ABSTAIN_CALIBRATION_GATE_FAILED"
+      },
+      "diagnostics": {
+        "train_attempts": 2870,
+        "train_fills": 1580,
+        "test_known_attempts": 1969,
+        "test_hypothetical_fills": 929,
+        "fill_auc": 0.6538616792249731,
+        "positive_attempt_ap": 0.13899190055255475,
+        "positive_attempt_base": 0.07262569832402235,
+        "fill_brier": 0.23337317418638812
+      }
+    },
+    "620": {
+      "train_hits": 49,
+      "cal_hits": 23,
+      "rank_pairs": 3448,
+      "ara_cal_objective": {
+        "v5_p": 0.18761331172253765,
+        "rank_p": 0.14937523741039724
+      },
+      "ara_selected": "v5_p",
+      "ara_test": {
+        "prior_p": {
+          "candidates": 5422,
+          "verified": 5414,
+          "actual_ara": 24,
+          "auc": 0.8453927025355596,
+          "ap": 0.02120251821457556,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 1,
+              "precision": 0.05,
+              "days_hit": 1,
+              "wilson95": [
+                0.008881219432873136,
+                0.23613589351256675
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 2,
+              "precision": 0.03333333333333333,
+              "days_hit": 2,
+              "wilson95": [
+                0.009189126490150246,
+                0.11363987528925378
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 2,
+              "precision": 0.02,
+              "days_hit": 2,
+              "wilson95": [
+                0.005501852234968185,
+                0.07001316294199365
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 5,
+              "precision": 0.025,
+              "days_hit": 5,
+              "wilson95": [
+                0.010724561470787711,
+                0.05717914415161715
+              ]
+            }
+          }
+        },
+        "v5_p": {
+          "candidates": 5422,
+          "verified": 5414,
+          "actual_ara": 24,
+          "auc": 0.865074211502783,
+          "ap": 0.1220704396432973,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 4,
+              "precision": 0.2,
+              "days_hit": 4,
+              "wilson95": [
+                0.0806563532712,
+                0.41602172202575993
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 6,
+              "precision": 0.1,
+              "days_hit": 6,
+              "wilson95": [
+                0.04664219945723587,
+                0.20149694492511044
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 6,
+              "precision": 0.06,
+              "days_hit": 6,
+              "wilson95": [
+                0.02778574526665662,
+                0.12476968531222507
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 8,
+              "precision": 0.04,
+              "days_hit": 8,
+              "wilson95": [
+                0.02040538715065641,
+                0.07693293829419882
+              ]
+            }
+          }
+        },
+        "rank_p": {
+          "candidates": 5422,
+          "verified": 5414,
+          "actual_ara": 24,
+          "auc": 0.8340367965367965,
+          "ap": 0.14233404460159507,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 4,
+              "precision": 0.2,
+              "days_hit": 4,
+              "wilson95": [
+                0.0806563532712,
+                0.41602172202575993
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 5,
+              "precision": 0.08333333333333333,
+              "days_hit": 5,
+              "wilson95": [
+                0.03611992405048589,
+                0.18069168468112481
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 6,
+              "precision": 0.06,
+              "days_hit": 6,
+              "wilson95": [
+                0.02778574526665662,
+                0.12476968531222507
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 8,
+              "precision": 0.04,
+              "days_hit": 8,
+              "wilson95": [
+                0.02040538715065641,
+                0.07693293829419882
+              ]
+            }
+          }
+        },
+        "v6_ara_p": {
+          "candidates": 5422,
+          "verified": 5414,
+          "actual_ara": 24,
+          "auc": 0.865074211502783,
+          "ap": 0.1220704396432973,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 4,
+              "precision": 0.2,
+              "days_hit": 4,
+              "wilson95": [
+                0.0806563532712,
+                0.41602172202575993
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 6,
+              "precision": 0.1,
+              "days_hit": 6,
+              "wilson95": [
+                0.04664219945723587,
+                0.20149694492511044
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 6,
+              "precision": 0.06,
+              "days_hit": 6,
+              "wilson95": [
+                0.02778574526665662,
+                0.12476968531222507
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 8,
+              "precision": 0.04,
+              "days_hit": 8,
+              "wilson95": [
+                0.02040538715065641,
+                0.07693293829419882
+              ]
+            }
+          }
+        }
+      },
+      "ara_delta_top3": {
+        "extra_hits": -1,
+        "bootstrap95": [
+          -3.0,
+          0.0
+        ]
+      },
+      "econ_cal": {
+        "ev_ridge": {
+          "picks": 30,
+          "days": 10,
+          "fills": 11,
+          "no_fill": 15,
+          "unverified": 4,
+          "positive_fills": 0,
+          "mean_net_per_fill": -0.015270056803954829,
+          "net_per_known_attempt": -0.006460408647827043,
+          "net_per_pick_with_missing_penalty": -0.009599020828116771,
+          "stress_net_per_pick_with_missing_penalty": -0.01310914234933372
+        },
+        "ev_tree": {
+          "picks": 30,
+          "days": 10,
+          "fills": 10,
+          "no_fill": 18,
+          "unverified": 2,
+          "positive_fills": 1,
+          "mean_net_per_fill": -0.01575793659243314,
+          "net_per_known_attempt": -0.00562783449729755,
+          "net_per_pick_with_missing_penalty": -0.007252645530811047,
+          "stress_net_per_pick_with_missing_penalty": -0.01058058780345187
+        }
+      },
+      "econ_selected": "ev_tree",
+      "econ_cal_positive_gate": {
+        "picks": 7,
+        "days": 5,
+        "fills": 0,
+        "no_fill": 7,
+        "unverified": 0,
+        "positive_fills": 0,
+        "mean_net_per_fill": null,
+        "net_per_known_attempt": 0.0,
+        "net_per_pick_with_missing_penalty": 0.0,
+        "stress_net_per_pick_with_missing_penalty": 0.0
+      },
+      "gate_pass_cal": false,
+      "econ_test": {
+        "v5_p": {
+          "picks": 60,
+          "days": 20,
+          "fills": 30,
+          "no_fill": 30,
+          "unverified": 0,
+          "positive_fills": 7,
+          "mean_net_per_fill": -0.015500019458684452,
+          "net_per_known_attempt": -0.007750009729342226,
+          "net_per_pick_with_missing_penalty": -0.007750009729342226,
+          "stress_net_per_pick_with_missing_penalty": -0.015205759167981957
+        },
+        "v6_ara_p": {
+          "picks": 60,
+          "days": 20,
+          "fills": 30,
+          "no_fill": 30,
+          "unverified": 0,
+          "positive_fills": 7,
+          "mean_net_per_fill": -0.015500019458684452,
+          "net_per_known_attempt": -0.007750009729342226,
+          "net_per_pick_with_missing_penalty": -0.007750009729342226,
+          "stress_net_per_pick_with_missing_penalty": -0.015205759167981957
+        },
+        "v6_ev": {
+          "picks": 60,
+          "days": 20,
+          "fills": 13,
+          "no_fill": 44,
+          "unverified": 3,
+          "positive_fills": 3,
+          "mean_net_per_fill": -0.007627786744276204,
+          "net_per_known_attempt": -0.0017396706609752747,
+          "net_per_pick_with_missing_penalty": -0.003152687127926511,
+          "stress_net_per_pick_with_missing_penalty": -0.0057350745116886035
+        }
+      },
+      "econ_test_gate": {
+        "picks": 0,
+        "status": "ABSTAIN_CALIBRATION_GATE_FAILED"
+      },
+      "diagnostics": {
+        "train_attempts": 2714,
+        "train_fills": 1463,
+        "test_known_attempts": 1857,
+        "test_hypothetical_fills": 878,
+        "fill_auc": 0.6735255862869695,
+        "positive_attempt_ap": 0.08463139038104142,
+        "positive_attempt_base": 0.05600430802369413,
+        "fill_brier": 0.2291799264690247
+      }
+    },
+    "635": {
+      "train_hits": 48,
+      "cal_hits": 20,
+      "rank_pairs": 3365,
+      "ara_cal_objective": {
+        "v5_p": 0.23429785673816772,
+        "rank_p": 0.2164460269180647
+      },
+      "ara_selected": "v5_p",
+      "ara_test": {
+        "prior_p": {
+          "candidates": 4997,
+          "verified": 4992,
+          "actual_ara": 20,
+          "auc": 0.8289923572003218,
+          "ap": 0.017636810695342845,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 1,
+              "precision": 0.05,
+              "days_hit": 1,
+              "wilson95": [
+                0.008881219432873136,
+                0.23613589351256675
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 2,
+              "precision": 0.03333333333333333,
+              "days_hit": 2,
+              "wilson95": [
+                0.009189126490150246,
+                0.11363987528925378
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 2,
+              "precision": 0.02,
+              "days_hit": 2,
+              "wilson95": [
+                0.005501852234968185,
+                0.07001316294199365
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 4,
+              "precision": 0.02,
+              "days_hit": 4,
+              "wilson95": [
+                0.007804300176394188,
+                0.050287865505193874
+              ]
+            }
+          }
+        },
+        "v5_p": {
+          "candidates": 4997,
+          "verified": 4992,
+          "actual_ara": 20,
+          "auc": 0.8554102976669349,
+          "ap": 0.17384357106094425,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 5,
+              "precision": 0.25,
+              "days_hit": 5,
+              "wilson95": [
+                0.11186005278940309,
+                0.4687050099580636
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 7,
+              "precision": 0.11666666666666667,
+              "days_hit": 7,
+              "wilson95": [
+                0.05767647403450049,
+                0.2217902059985814
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 8,
+              "precision": 0.08,
+              "days_hit": 8,
+              "wilson95": [
+                0.04109296948581091,
+                0.14998266879403072
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 8,
+              "precision": 0.04,
+              "days_hit": 8,
+              "wilson95": [
+                0.02040538715065641,
+                0.07693293829419882
+              ]
+            }
+          }
+        },
+        "rank_p": {
+          "candidates": 4997,
+          "verified": 4992,
+          "actual_ara": 20,
+          "auc": 0.7821399839098955,
+          "ap": 0.10153042887497557,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 3,
+              "precision": 0.15,
+              "days_hit": 3,
+              "wilson95": [
+                0.05236779195949584,
+                0.36042329588695743
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 6,
+              "precision": 0.1,
+              "days_hit": 6,
+              "wilson95": [
+                0.04664219945723587,
+                0.20149694492511044
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 7,
+              "precision": 0.07,
+              "days_hit": 7,
+              "wilson95": [
+                0.034318824364064096,
+                0.13749671006529757
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 7,
+              "precision": 0.035,
+              "days_hit": 7,
+              "wilson95": [
+                0.017055324637357105,
+                0.07047146086668134
+              ]
+            }
+          }
+        },
+        "v6_ara_p": {
+          "candidates": 4997,
+          "verified": 4992,
+          "actual_ara": 20,
+          "auc": 0.8554102976669349,
+          "ap": 0.17384357106094425,
+          "top": {
+            "1": {
+              "picks": 20,
+              "hits": 5,
+              "precision": 0.25,
+              "days_hit": 5,
+              "wilson95": [
+                0.11186005278940309,
+                0.4687050099580636
+              ]
+            },
+            "3": {
+              "picks": 60,
+              "hits": 7,
+              "precision": 0.11666666666666667,
+              "days_hit": 7,
+              "wilson95": [
+                0.05767647403450049,
+                0.2217902059985814
+              ]
+            },
+            "5": {
+              "picks": 100,
+              "hits": 8,
+              "precision": 0.08,
+              "days_hit": 8,
+              "wilson95": [
+                0.04109296948581091,
+                0.14998266879403072
+              ]
+            },
+            "10": {
+              "picks": 200,
+              "hits": 8,
+              "precision": 0.04,
+              "days_hit": 8,
+              "wilson95": [
+                0.02040538715065641,
+                0.07693293829419882
+              ]
+            }
+          }
+        }
+      },
+      "ara_delta_top3": {
+        "extra_hits": -1,
+        "bootstrap95": [
+          -3.0,
+          0.0
+        ]
+      },
+      "econ_cal": {
+        "ev_ridge": {
+          "picks": 30,
+          "days": 10,
+          "fills": 7,
+          "no_fill": 18,
+          "unverified": 5,
+          "positive_fills": 0,
+          "mean_net_per_fill": -0.014806795865684246,
+          "net_per_known_attempt": -0.004145902842391589,
+          "net_per_pick_with_missing_penalty": -0.008454919035326325,
+          "stress_net_per_pick_with_missing_penalty": -0.01090010567342562
+        },
+        "ev_tree": {
+          "picks": 30,
+          "days": 10,
+          "fills": 11,
+          "no_fill": 16,
+          "unverified": 3,
+          "positive_fills": 2,
+          "mean_net_per_fill": -0.012791783776897592,
+          "net_per_known_attempt": -0.0052114674646619825,
+          "net_per_pick_with_missing_penalty": -0.007690320718195784,
+          "stress_net_per_pick_with_missing_penalty": -0.011667519403385718
+        }
+      },
+      "econ_selected": "ev_tree",
+      "econ_cal_positive_gate": {
+        "picks": 0,
+        "days": 0,
+        "fills": 0,
+        "no_fill": 0,
+        "unverified": 0,
+        "positive_fills": 0,
+        "mean_net_per_fill": null,
+        "net_per_known_attempt": null,
+        "net_per_pick_with_missing_penalty": null,
+        "stress_net_per_pick_with_missing_penalty": null
+      },
+      "gate_pass_cal": false,
+      "econ_test": {
+        "v5_p": {
+          "picks": 60,
+          "days": 20,
+          "fills": 32,
+          "no_fill": 26,
+          "unverified": 2,
+          "positive_fills": 5,
+          "mean_net_per_fill": -0.019139035142980775,
+          "net_per_known_attempt": -0.010559467665092841,
+          "net_per_pick_with_missing_penalty": -0.011207485409589747,
+          "stress_net_per_pick_with_missing_penalty": -0.019627546731769304
+        },
+        "v6_ara_p": {
+          "picks": 60,
+          "days": 20,
+          "fills": 32,
+          "no_fill": 26,
+          "unverified": 2,
+          "positive_fills": 5,
+          "mean_net_per_fill": -0.019139035142980775,
+          "net_per_known_attempt": -0.010559467665092841,
+          "net_per_pick_with_missing_penalty": -0.011207485409589747,
+          "stress_net_per_pick_with_missing_penalty": -0.019627546731769304
+        },
+        "v6_ev": {
+          "picks": 60,
+          "days": 20,
+          "fills": 20,
+          "no_fill": 38,
+          "unverified": 2,
+          "positive_fills": 1,
+          "mean_net_per_fill": -0.01548419488522873,
+          "net_per_known_attempt": -0.005339377546630597,
+          "net_per_pick_with_missing_penalty": -0.006161398295076243,
+          "stress_net_per_pick_with_missing_penalty": -0.009303079830498235
+        }
+      },
+      "econ_test_gate": {
+        "picks": 0,
+        "status": "ABSTAIN_CALIBRATION_GATE_FAILED"
+      },
+      "diagnostics": {
+        "train_attempts": 2580,
+        "train_fills": 1279,
+        "test_known_attempts": 1765,
+        "test_hypothetical_fills": 855,
+        "fill_auc": 0.6744913565966197,
+        "positive_attempt_ap": 0.0967218494793758,
+        "positive_attempt_base": 0.056090651558073655,
+        "fill_brier": 0.2292706342358578
+      }
+    }
+  },
+  "promotion": "RESEARCH_ONLY",
+  "method": "calibration-only model choice; no test-based selection",
+  "prospective_sessions": 0
+}
