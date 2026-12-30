@@ -1,0 +1,245 @@
+{
+  "period": [
+    "2023-10-30",
+    "2026-12-28"
+  ],
+  "source_commit": "e1ef9803ad139a2f9066f287bf87f5586efbd8bc",
+  "source_sha256": "28c9ec4ef08f0cfea22527a12bcd20ec3f25e8a5d633bead809600d4f47ccee5",
+  "reference_sha256": "c38d44e66243833eed41beb2aecfb0407ab8b16635c62b64defba1617e6f12e2",
+  "sessions": 753,
+  "registry": 991,
+  "registry_status": {
+    "active": 946,
+    "delisted": 45
+  },
+  "delisted_with_date": 0,
+  "reference_tickers": 983,
+  "registry_not_in_ref_count": 8,
+  "reference_not_in_registry": [],
+  "reference_not_in_registry_rows": 0,
+  "reference_not_in_registry_traded": 0,
+  "stock_stats": {
+    "ref_rows": 712849,
+    "ref_traded": 629565,
+    "file_present": 991,
+    "rows": 712849,
+    "traded": 629565,
+    "open_missing": 331763,
+    "matched": 712849,
+    "volume_exact": 712849,
+    "foreign_exact": 712849,
+    "freq_exact": 712849,
+    "matched_ref_traded": 629565,
+    "both_traded": 629565,
+    "ref_traded_open_missing": 331763,
+    "ref_missing_open": 331763,
+    "ref_missing_open_filled": 0,
+    "hlc_exact": 629565,
+    "h_pairs": 629565,
+    "h_exact": 629565,
+    "h_within_tick": 629565,
+    "h_gt2": 0,
+    "l_pairs": 629565,
+    "l_exact": 629565,
+    "l_within_tick": 629565,
+    "l_gt2": 0,
+    "c_pairs": 629565,
+    "c_exact": 629565,
+    "c_within_tick": 629565,
+    "c_gt2": 0,
+    "copy_den": 297721,
+    "copy_prev_close": 144715,
+    "complete_ohlc": 297802,
+    "o_pairs": 297802,
+    "o_exact": 297802,
+    "o_within_tick": 297802,
+    "o_gt2": 0,
+    "ref_missing_rows": 0,
+    "ref_missing_traded": 0,
+    "dividends_events": 0,
+    "yahoo_file": 919,
+    "yahoo_rows": 669528,
+    "yahoo_candidate_open": 329788,
+    "splits_events": 61,
+    "bad_ohlc": 16
+  },
+  "locked_original_sample_stats": {
+    "ref_rows": 71002,
+    "ref_traded": 61981,
+    "file_present": 100,
+    "rows": 71002,
+    "traded": 61981,
+    "open_missing": 31959,
+    "matched": 71002,
+    "volume_exact": 71002,
+    "foreign_exact": 71002,
+    "freq_exact": 71002,
+    "matched_ref_traded": 61981,
+    "both_traded": 61981,
+    "ref_traded_open_missing": 31959,
+    "ref_missing_open": 31959,
+    "ref_missing_open_filled": 0,
+    "hlc_exact": 61981,
+    "h_pairs": 61981,
+    "h_exact": 61981,
+    "h_within_tick": 61981,
+    "h_gt2": 0,
+    "l_pairs": 61981,
+    "l_exact": 61981,
+    "l_within_tick": 61981,
+    "l_gt2": 0,
+    "c_pairs": 61981,
+    "c_exact": 61981,
+    "c_within_tick": 61981,
+    "c_gt2": 0,
+    "copy_den": 30013,
+    "copy_prev_close": 15456,
+    "complete_ohlc": 30022,
+    "o_pairs": 30022,
+    "o_exact": 30022,
+    "o_within_tick": 30022,
+    "o_gt2": 0,
+    "ref_missing_rows": 0,
+    "ref_missing_traded": 0,
+    "dividends_events": 0,
+    "yahoo_file": 87,
+    "yahoo_rows": 62455,
+    "yahoo_candidate_open": 30121,
+    "bad_ohlc": 1,
+    "splits_events": 7
+  },
+  "sample_in_registry": 100,
+  "original_sample_liquid": 78,
+  "original_sample_removed": 10,
+  "corporate_actions": {
+    "dividends_files": 622,
+    "dividends_events_in_window": 1397,
+    "dividends_tickers_with_event": 446,
+    "splits_files": 268,
+    "splits_events_in_window": 61,
+    "splits_tickers_with_event": 54
+  },
+  "ihsg": {
+    "rows": 753,
+    "unique_dates": 753,
+    "matched_ref_sessions": 753,
+    "missing_ref_sessions": 0,
+    "extra_sessions": 0,
+    "columns": [
+      "date",
+      "value"
+    ]
+  },
+  "third_source_verified_samples": 0,
+  "gate": "BLOCKED: no independent third source; no strategy evaluation",
+  "risan_yahoo_locked_sample_diagnostic": {
+    "rows": 61981,
+    "coverage": 0.9667962762782143,
+    "covered_n": 59923,
+    "per_ticker_min": 0.0,
+    "per_ticker_below_98_count": 10,
+    "open_pairs": 29801,
+    "open_codes": 81,
+    "open_years": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "bad_yahoo": 0,
+    "bad_idx": 1,
+    "copy_yahoo": 0.5139299140708915,
+    "copy_idx": 0.5156417830290011,
+    "false_copy": 0.0006237006237006237,
+    "over_2_ticks": 0.0010115951710645609,
+    "third_sample_with_yahoo_open": 191,
+    "third_verified": 0,
+    "o_n": 29801,
+    "o_within_tick": 0.9984564276366565,
+    "h_n": 59923,
+    "h_within_tick": 0.9987150176059276,
+    "l_n": 59923,
+    "l_within_tick": 0.9988485222702468,
+    "c_n": 59923,
+    "c_within_tick": 0.9990487792667256,
+    "diagnostic_gate": {
+      "sample": "PASS",
+      "coverage": "FAIL",
+      "per_ticker": "FAIL",
+      "open_pairs": "PASS",
+      "open": "PASS",
+      "high": "PASS",
+      "low": "PASS",
+      "close": "PASS",
+      "over_2_ticks": "FAIL",
+      "price_consistency": "FAIL",
+      "copy_gap": "PASS",
+      "false_copy": "PASS",
+      "third_source": "UNVERIFIED",
+      "corporate_actions_verified": "UNVERIFIED",
+      "historical_boards_verified": "UNVERIFIED"
+    }
+  },
+  "prior_locked_gate": [
+    {
+      "metric": "sample",
+      "status": "PASS"
+    },
+    {
+      "metric": "coverage",
+      "status": "FAIL"
+    },
+    {
+      "metric": "per_ticker",
+      "status": "FAIL"
+    },
+    {
+      "metric": "open_pairs",
+      "status": "PASS"
+    },
+    {
+      "metric": "open",
+      "status": "PASS"
+    },
+    {
+      "metric": "high",
+      "status": "PASS"
+    },
+    {
+      "metric": "low",
+      "status": "PASS"
+    },
+    {
+      "metric": "close",
+      "status": "PASS"
+    },
+    {
+      "metric": "over_2_ticks",
+      "status": "FAIL"
+    },
+    {
+      "metric": "price_consistency",
+      "status": "FAIL"
+    },
+    {
+      "metric": "copy_gap",
+      "status": "PASS"
+    },
+    {
+      "metric": "false_copy",
+      "status": "PASS"
+    },
+    {
+      "metric": "third_source",
+      "status": "UNVERIFIED"
+    },
+    {
+      "metric": "corporate_actions_verified",
+      "status": "UNVERIFIED"
+    },
+    {
+      "metric": "historical_boards_verified",
+      "status": "UNVERIFIED"
+    }
+  ]
+}

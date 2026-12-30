@@ -1,0 +1,27 @@
+[
+  {
+    "path": "SAHAM-ID-AUDIT.md",
+    "sha256": "3c44c1d511406e94d0b813d4d870dc404bb155a489c282b2af80e8fb38658aca",
+    "bytes": 3191
+  },
+  {
+    "path": "STOCKBIT-FEASIBILITY.md",
+    "sha256": "6908942059c7f631d2048bbe3ec5f365cb4af68256cdf9ff356f449239451b8c",
+    "bytes": 4734
+  },
+  {
+    "path": "audit.py",
+    "sha256": "68fb4de6a832e1b4d5432b72454bfa99e96b3990d8cfffb373b86003e640ab4b",
+    "bytes": 7042
+  },
+  {
+    "path": "summary.json",
+    "sha256": "eb91c4a32c587a7915c40dbd31e41b85554166366fcb19014230f2cefbf3881d",
+    "bytes": 5825
+  },
+  {
+    "path": "supplement.py",
+    "sha256": "9c4a57f077ff80baf74ef3249ddb7be9f5e9b0c3b8f010f7322a33adb780a7a8",
+    "bytes": 4820
+  }
+]
