@@ -35,3 +35,7 @@ See [the Saham ID audit](research/data-quality/2026-12-30/SAHAM-ID-AUDIT.md), [a
 - No new model, refit, backtest, changes to locked V15 rules or active prospective validation. Historical V15 is still suspended.
 
 The update includes aggregate audit statistics and reproduction code only. Raw provider datasets, ticker-date audit rows, credentials, and active research state remain excluded. Existing archived model files and their manifest are unchanged; see the supplementary manifest under the audit directory.
+
+## Restore original daily data locally
+
+Use [the local import guide](tools/README.md) and `tools/prepare_daily_data.py` with the authorized original V6 ZIP. The verified import creates lossless daily JSON, a flat CSV, session dates and a checksum manifest, without changing the models or publishing source records.
